@@ -26,3 +26,22 @@ Human responsibilities:
 - Review evidence summaries.
 - Execute retrieval evaluation.
 - Verify test results.
+
+## Evidence-Grounded Reporting
+
+AI assistance:
+- Drafted structured assessment report schemas.
+- Connected reliability engine with evidence retrieval.
+- Implemented conditional retrieval and topic filtering.
+- Drafted report safety and citation integrity tests.
+
+Design decisions:
+- BM25 selected using development benchmark results.
+- Deterministic reporting used as the MVP baseline.
+- Missing relevant evidence explicitly disclosed.
+- No LLM override of classifier decisions.
+
+Human responsibilities:
+- Execute and verify tests.
+- Verify medical source accuracy.
+- Review generated assessments.
