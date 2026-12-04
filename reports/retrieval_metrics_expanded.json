@@ -1,0 +1,653 @@
+{
+  "bm25": {
+    "answerable_questions": 11,
+    "unanswerable_questions": 4,
+    "recall_at_3": 0.8636363636363636,
+    "hit_rate_at_3": 0.9090909090909091,
+    "mrr_at_3": 0.8181818181818182,
+    "unanswerable_no_result_rate": 0.0,
+    "cases": [
+      {
+        "kind": "paraphrase",
+        "query": "Which grade has separate, individually recognizable gland units?",
+        "expected_ids": [
+          "E001"
+        ],
+        "retrieved_ids": [
+          "E002",
+          "E001",
+          "E007"
+        ],
+        "relevant_ranks": [
+          2
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "Where do sieve-like cribriform formations and glomerulations fit?",
+        "expected_ids": [
+          "E002"
+        ],
+        "retrieved_ids": [
+          "E002",
+          "E003",
+          "E005"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "How is central comedo-type necrosis categorized?",
+        "expected_ids": [
+          "E003"
+        ],
+        "retrieved_ids": [
+          "E001"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "ambiguity",
+        "query": "A few suspect fused glands sit between intact glands. What helps distinguish adjacent patterns?",
+        "expected_ids": [
+          "E004",
+          "E006"
+        ],
+        "retrieved_ids": [
+          "E004",
+          "E009",
+          "E010"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "How are higher-grade components quantified with multiple tumor foci?",
+        "expected_ids": [
+          "E005"
+        ],
+        "retrieved_ids": [
+          "E005",
+          "E003",
+          "E007"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "ambiguity",
+        "query": "How much do observers disagree around the lowest two grade groups?",
+        "expected_ids": [
+          "E006"
+        ],
+        "retrieved_ids": [
+          "E007",
+          "E006",
+          "E008"
+        ],
+        "relevant_ranks": [
+          2
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "Does a single local Gleason pattern determine the overall grade group?",
+        "expected_ids": [
+          "E007",
+          "E010"
+        ],
+        "retrieved_ids": [
+          "E007",
+          "E010",
+          "E006"
+        ],
+        "relevant_ranks": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "How low can a combined score be in current grading practice?",
+        "expected_ids": [
+          "E008"
+        ],
+        "retrieved_ids": [
+          "E008",
+          "E011",
+          "E010"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "Which stain can highlight basal cells in benign acini?",
+        "expected_ids": [
+          "E009",
+          "E011"
+        ],
+        "retrieved_ids": [
+          "E009",
+          "E011",
+          "E010"
+        ],
+        "relevant_ranks": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "Can the dominant patch annotation hide a minority pattern?",
+        "expected_ids": [
+          "E010"
+        ],
+        "retrieved_ids": [
+          "E010",
+          "E007",
+          "E011"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "ambiguity",
+        "query": "Can benign atrophy mimic prostate carcinoma despite gaps in basal cells?",
+        "expected_ids": [
+          "E011"
+        ],
+        "retrieved_ids": [
+          "E011",
+          "E009",
+          "E001"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "out_of_domain",
+        "query": "How does basalt solidify after a volcanic eruption?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E007",
+          "E010",
+          "E009"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "out_of_domain",
+        "query": "How are tomato glands and leaf anatomy identified?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E009",
+          "E004",
+          "E003"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "insufficient",
+        "query": "What is the optimal probability cutoff for this prostate grading model?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E006",
+          "E001",
+          "E009"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "insufficient",
+        "query": "What is the patient's Gleason score from one G4 patch?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E008",
+          "E010",
+          "E001"
+        ],
+        "relevant_ranks": []
+      }
+    ]
+  },
+  "tfidf": {
+    "answerable_questions": 11,
+    "unanswerable_questions": 4,
+    "recall_at_3": 0.8181818181818182,
+    "hit_rate_at_3": 0.9090909090909091,
+    "mrr_at_3": 0.7727272727272727,
+    "unanswerable_no_result_rate": 0.0,
+    "cases": [
+      {
+        "kind": "paraphrase",
+        "query": "Which grade has separate, individually recognizable gland units?",
+        "expected_ids": [
+          "E001"
+        ],
+        "retrieved_ids": [
+          "E007",
+          "E001",
+          "E002"
+        ],
+        "relevant_ranks": [
+          2
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "Where do sieve-like cribriform formations and glomerulations fit?",
+        "expected_ids": [
+          "E002"
+        ],
+        "retrieved_ids": [
+          "E002",
+          "E003"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "How is central comedo-type necrosis categorized?",
+        "expected_ids": [
+          "E003"
+        ],
+        "retrieved_ids": [],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "ambiguity",
+        "query": "A few suspect fused glands sit between intact glands. What helps distinguish adjacent patterns?",
+        "expected_ids": [
+          "E004",
+          "E006"
+        ],
+        "retrieved_ids": [
+          "E004",
+          "E001",
+          "E010"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "How are higher-grade components quantified with multiple tumor foci?",
+        "expected_ids": [
+          "E005"
+        ],
+        "retrieved_ids": [
+          "E005",
+          "E007",
+          "E006"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "ambiguity",
+        "query": "How much do observers disagree around the lowest two grade groups?",
+        "expected_ids": [
+          "E006"
+        ],
+        "retrieved_ids": [
+          "E007",
+          "E006",
+          "E008"
+        ],
+        "relevant_ranks": [
+          2
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "Does a single local Gleason pattern determine the overall grade group?",
+        "expected_ids": [
+          "E007",
+          "E010"
+        ],
+        "retrieved_ids": [
+          "E007",
+          "E001",
+          "E002"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "How low can a combined score be in current grading practice?",
+        "expected_ids": [
+          "E008"
+        ],
+        "retrieved_ids": [
+          "E008",
+          "E006"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "Which stain can highlight basal cells in benign acini?",
+        "expected_ids": [
+          "E009",
+          "E011"
+        ],
+        "retrieved_ids": [
+          "E009",
+          "E011"
+        ],
+        "relevant_ranks": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "Can the dominant patch annotation hide a minority pattern?",
+        "expected_ids": [
+          "E010"
+        ],
+        "retrieved_ids": [
+          "E010",
+          "E001",
+          "E002"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "ambiguity",
+        "query": "Can benign atrophy mimic prostate carcinoma despite gaps in basal cells?",
+        "expected_ids": [
+          "E011"
+        ],
+        "retrieved_ids": [
+          "E009",
+          "E011",
+          "E001"
+        ],
+        "relevant_ranks": [
+          2
+        ]
+      },
+      {
+        "kind": "out_of_domain",
+        "query": "How does basalt solidify after a volcanic eruption?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E007"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "out_of_domain",
+        "query": "How are tomato glands and leaf anatomy identified?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E009",
+          "E004",
+          "E001"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "insufficient",
+        "query": "What is the optimal probability cutoff for this prostate grading model?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E006",
+          "E001",
+          "E007"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "insufficient",
+        "query": "What is the patient's Gleason score from one G4 patch?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E008",
+          "E010",
+          "E001"
+        ],
+        "relevant_ranks": []
+      }
+    ]
+  },
+  "hybrid": {
+    "answerable_questions": 11,
+    "unanswerable_questions": 4,
+    "recall_at_3": 0.8181818181818182,
+    "hit_rate_at_3": 0.9090909090909091,
+    "mrr_at_3": 0.7575757575757575,
+    "unanswerable_no_result_rate": 0.0,
+    "cases": [
+      {
+        "kind": "paraphrase",
+        "query": "Which grade has separate, individually recognizable gland units?",
+        "expected_ids": [
+          "E001"
+        ],
+        "retrieved_ids": [
+          "E002",
+          "E007",
+          "E001"
+        ],
+        "relevant_ranks": [
+          3
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "Where do sieve-like cribriform formations and glomerulations fit?",
+        "expected_ids": [
+          "E002"
+        ],
+        "retrieved_ids": [
+          "E002",
+          "E003",
+          "E005"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "How is central comedo-type necrosis categorized?",
+        "expected_ids": [
+          "E003"
+        ],
+        "retrieved_ids": [
+          "E001"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "ambiguity",
+        "query": "A few suspect fused glands sit between intact glands. What helps distinguish adjacent patterns?",
+        "expected_ids": [
+          "E004",
+          "E006"
+        ],
+        "retrieved_ids": [
+          "E004",
+          "E009",
+          "E010"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "How are higher-grade components quantified with multiple tumor foci?",
+        "expected_ids": [
+          "E005"
+        ],
+        "retrieved_ids": [
+          "E005",
+          "E007",
+          "E006"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "ambiguity",
+        "query": "How much do observers disagree around the lowest two grade groups?",
+        "expected_ids": [
+          "E006"
+        ],
+        "retrieved_ids": [
+          "E007",
+          "E006",
+          "E008"
+        ],
+        "relevant_ranks": [
+          2
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "Does a single local Gleason pattern determine the overall grade group?",
+        "expected_ids": [
+          "E007",
+          "E010"
+        ],
+        "retrieved_ids": [
+          "E007",
+          "E001",
+          "E002"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "How low can a combined score be in current grading practice?",
+        "expected_ids": [
+          "E008"
+        ],
+        "retrieved_ids": [
+          "E008",
+          "E006",
+          "E011"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "terminology",
+        "query": "Which stain can highlight basal cells in benign acini?",
+        "expected_ids": [
+          "E009",
+          "E011"
+        ],
+        "retrieved_ids": [
+          "E009",
+          "E011",
+          "E010"
+        ],
+        "relevant_ranks": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "paraphrase",
+        "query": "Can the dominant patch annotation hide a minority pattern?",
+        "expected_ids": [
+          "E010"
+        ],
+        "retrieved_ids": [
+          "E010",
+          "E007",
+          "E001"
+        ],
+        "relevant_ranks": [
+          1
+        ]
+      },
+      {
+        "kind": "ambiguity",
+        "query": "Can benign atrophy mimic prostate carcinoma despite gaps in basal cells?",
+        "expected_ids": [
+          "E011"
+        ],
+        "retrieved_ids": [
+          "E009",
+          "E011",
+          "E001"
+        ],
+        "relevant_ranks": [
+          2
+        ]
+      },
+      {
+        "kind": "out_of_domain",
+        "query": "How does basalt solidify after a volcanic eruption?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E007",
+          "E010",
+          "E009"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "out_of_domain",
+        "query": "How are tomato glands and leaf anatomy identified?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E009",
+          "E004",
+          "E001"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "insufficient",
+        "query": "What is the optimal probability cutoff for this prostate grading model?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E006",
+          "E001",
+          "E009"
+        ],
+        "relevant_ranks": []
+      },
+      {
+        "kind": "insufficient",
+        "query": "What is the patient's Gleason score from one G4 patch?",
+        "expected_ids": [],
+        "retrieved_ids": [
+          "E008",
+          "E010",
+          "E001"
+        ],
+        "relevant_ranks": []
+      }
+    ]
+  }
+}

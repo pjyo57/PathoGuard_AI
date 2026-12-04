@@ -22,7 +22,12 @@ def tokenize(text: str) -> list[str]:
 
 class HybridRetriever:
 
-    def __init__(self, corpus_path=DEFAULT_CORPUS):
+    def __init__(
+        self,
+        corpus_path: str | Path = DEFAULT_CORPUS,
+        *,
+        excluded_topics: frozenset[str] = frozenset(),
+    ):
 
         self.documents = json.loads(
             Path(corpus_path).read_text(
@@ -30,6 +35,9 @@ class HybridRetriever:
             )
         )
 
+        self.documents = [
+            doc for doc in self.documents if doc["topic"] not in excluded_topics
+        ]
         if not self.documents:
             raise ValueError("Knowledge base is empty")
 

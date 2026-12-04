@@ -88,7 +88,8 @@ def test_citation_integrity(retriever):
         assert f"[{evidence.id}]" in report.summary
 
 
-def test_insufficient_nc_evidence(retriever):
+def test_insufficient_nc_evidence():
+    retriever = HybridRetriever(excluded_topics=frozenset({"NC"}))
 
     report = generate_report(
         payload([0.95, 0.02, 0.02, 0.01]),
@@ -122,3 +123,15 @@ def test_mandatory_review(retriever):
     assert report.decision.human_review_required
     assert report.decision.review_status == "PENDING"
     assert report.limitations
+
+
+def test_nc_report_with_benign_literature(retriever):
+    report = generate_report(
+        payload([0.95, 0.02, 0.02, 0.01]),
+        POLICY,
+        retriever,
+    )
+
+    assert report.decision.status == DecisionStatus.PROVISIONAL
+    assert report.evidence_status == "AVAILABLE"
+    assert {item.id for item in report.evidence} == {"E009", "E011"}

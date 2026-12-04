@@ -25,8 +25,9 @@ st.set_page_config(
 
 
 @st.cache_resource
-def load_retriever():
-    return HybridRetriever()
+def load_retriever(omit_benign_evidence: bool = False):
+    excluded = frozenset({"NC"}) if omit_benign_evidence else frozenset()
+    return HybridRetriever(excluded_topics=excluded)
 
 
 retriever = load_retriever()
@@ -69,7 +70,7 @@ DEMO_CASES = {
         },
         "image_quality_ok": False,
     },
-    "Insufficient NC evidence": {
+    "NC with benign literature": {
         "probabilities": {
             "NC": 0.95,
             "G3": 0.02,
@@ -79,6 +80,9 @@ DEMO_CASES = {
         "image_quality_ok": True,
     },
 }
+
+
+DEMO_CASES["Insufficient NC evidence"] = DEMO_CASES["NC with benign literature"]
 
 
 st.title("🛡️ PathoGuard AI")
@@ -160,12 +164,14 @@ if run_assessment:
         entropy_threshold=entropy_threshold,
     )
 
+    omit_benign_evidence = selected_case == "Insufficient NC evidence"
+    case_retriever = load_retriever(omit_benign_evidence)
     start = time.perf_counter()
 
     report = generate_report(
         payload,
         policy,
-        retriever,
+        case_retriever,
         method=method,
     )
 
@@ -178,6 +184,7 @@ if run_assessment:
         {
             "mode": "synthetic",
             "scenario": selected_case,
+            "benign_evidence_omitted": omit_benign_evidence,
             "case_id": payload["case_id"],
             "model_version": payload["model_version"],
             "policy": policy.model_dump(),
@@ -195,6 +202,7 @@ if run_assessment:
     st.session_state["assessment"] = {
         "report": report.model_dump(mode="json"),
         "payload": payload,
+        "benign_evidence_omitted": omit_benign_evidence,
         "policy": policy.model_dump(),
         "scenario": selected_case,
         "latency_ms": latency_ms,
@@ -376,6 +384,8 @@ with assessment_tab:
                     )
 
         else:
+            if assessment["benign_evidence_omitted"]:
+                st.caption("This scenario intentionally omits benign-tissue literature.")
 
             st.warning(
                 "Relevant evidence is unavailable "
@@ -477,7 +487,7 @@ with evaluation_tab:
     st.header("Retrieval evaluation")
 
     st.caption(
-        "Eight-question development benchmark. "
+        "Original eight-question development benchmark. "
         "Not independent clinical validation."
     )
 
@@ -537,6 +547,27 @@ with evaluation_tab:
 
         st.info(
             "Run the retrieval evaluation first."
+        )
+
+    st.subheader("Expanded retrieval benchmark")
+    expanded_path = ROOT / "reports" / "retrieval_metrics_expanded.json"
+    if expanded_path.exists():
+        expanded = json.loads(expanded_path.read_text(encoding="utf-8"))
+        columns = {
+            "recall_at_3": "Recall@3",
+            "hit_rate_at_3": "Hit Rate@3",
+            "mrr_at_3": "MRR@3",
+            "unanswerable_no_result_rate": "No result on unanswerable queries",
+        }
+        rows = {
+            method: {label: result[key] for key, label in columns.items()}
+            for method, result in expanded.items()
+        }
+        st.caption("11 answerable and 4 unanswerable development queries.")
+        st.dataframe(pd.DataFrame.from_dict(rows, orient="index"))
+        st.caption(
+            "BM25 led on Recall@3 and MRR@3. Every method returned results "
+            "for all four unanswerable queries. Retrieval rankings do not establish answerability."
         )
 
     st.subheader("Vision evaluation")

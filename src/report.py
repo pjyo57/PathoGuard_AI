@@ -11,7 +11,7 @@ from src.rag.retriever import HybridRetriever
 
 
 CLASS_QUERIES = {
-    "NC": "Gleason grading applies to prostate carcinoma",
+    "NC": "benign prostate glands basal cell compartment proliferations",
     "G3": "Gleason pattern 3 individually distinguishable glands",
     "G4": "Gleason pattern 4 cribriform fused glomeruloid glands",
     "G5": "Gleason pattern 5 solid tumor comedonecrosis",
@@ -120,13 +120,6 @@ def generate_report(
     for item in retrieved:
 
         if item["topic"] not in allowed_topics:
-            continue
-
-        # Current NC passage is not evidence of benign tissue.
-        if (
-            decision.status == DecisionStatus.PROVISIONAL
-            and decision.predicted_class == "NC"
-        ):
             continue
 
         evidence.append(

@@ -12,11 +12,12 @@ python -m streamlit run dashboard/app.py
 python -m pytest tests/ -v
 ```
 
-Select a scenario and run the assessment. The quality flag can trigger abstention even at 90% model probability. The historical NC scenario demonstrates a provisional reliability decision with insufficient supporting evidence. A simulated reviewer must confirm the action before it is saved. Assessment and review events are linked by ID in an ignored local JSONL log at `artifacts/audit/events.jsonl`.
+Select a scenario and run the assessment. The quality flag can trigger abstention even at 90% model probability. The demo can intentionally omit benign-tissue literature to demonstrate a provisional reliability decision with insufficient supporting evidence. A simulated reviewer must confirm the action before it is saved. Assessment and review events are linked by ID in an ignored local JSONL log at `artifacts/audit/events.jsonl`.
 
 ## Evaluation and scope
 
 - The eight-question retrieval development benchmark is reproducible with `python -m evaluation.evaluate_retrieval`. BM25 achieved an MRR@3 of 1.000 on that benchmark.
+- The separate 15-query benchmark runs with `python -m evaluation.evaluate_retrieval_expanded`. BM25 led with 0.864 Recall@3 and 0.818 MRR@3 on the 11 answerable queries. All methods returned hits for all four unanswerable queries. See [the evidence and benchmark notes](reports/evidence_review.md).
 - The demonstration thresholds of 0.80 maximum-probability minimum and 0.60 normalized-entropy maximum are illustrative.
 - The planned SICAPv2 integration requires the exported checkpoint, exact preprocessing, class mapping and patient-disjoint evaluation. Clinical performance and calibration are pending.
 

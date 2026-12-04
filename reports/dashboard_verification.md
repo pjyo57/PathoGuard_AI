@@ -9,3 +9,7 @@ Verified December 5, 2026 on Windows with Python 3.11 and Streamlit 1.58. WSL ac
 - The original eight-question retrieval metrics reproduced exactly. BM25, TF-IDF and hybrid achieved MRR@3 of 1.000, 0.917 and 0.938, respectively. All three achieved 1.000 Recall@3 and Hit Rate@3 on this development benchmark.
 
 The five scenarios use synthetic probabilities. The checkpoint and held-out SICAPv2 predictions were unavailable in the checkout.
+
+## Expanded corpus verification
+
+The expanded version returned **34 passed** in 9.03 seconds on the same environment. The dashboard regression now covers six synthetic scenarios, including benign literature available and explicitly omitted. See evidence_review.md for the harder retrieval results.

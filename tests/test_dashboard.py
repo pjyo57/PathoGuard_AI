@@ -18,6 +18,7 @@ def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
 
     metrics = json.loads((ROOT / "reports" / "retrieval_metrics.json").read_text())
     assert app.dataframe[0].value.loc["bm25", "mrr_at_3"] == metrics["bm25"]["mrr_at_3"]
+    assert app.dataframe[1].value.loc["bm25", "MRR@3"] < 1.0
     assert "Mandatory human review" in app.get("graphviz_chart")[0].proto.spec
 
     scenarios = [
@@ -25,6 +26,7 @@ def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
         ("Ambiguous prediction", "REVIEW_REQUIRED", "AMBIGUOUS_PREDICTION"),
         ("Poor image quality", "REVIEW_REQUIRED", "IMAGE_QUALITY_FAILED_OR_UNVERIFIED"),
         ("Insufficient NC evidence", "PROVISIONAL", "CONFIGURED_CHECKS_PASSED"),
+        ("NC with benign literature", "PROVISIONAL", "CONFIGURED_CHECKS_PASSED"),
         ("Confident G4 prediction", "PROVISIONAL", "CONFIGURED_CHECKS_PASSED"),
     ]
     for scenario, status, reason in scenarios:
@@ -41,14 +43,17 @@ def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
             assert report["evidence_status"] == "INSUFFICIENT"
             assert any("Relevant evidence is unavailable" in box.value for box in app.warning)
 
+        if scenario == "NC with benign literature":
+            assert report["evidence_status"] == "AVAILABLE"
+
     assessment = app.session_state["assessment"]
     original_decision = assessment["report"]["decision"].copy()
     assert assessment["report"]["evidence"][0]["id"] == "E002"
-    assert len(audit.read_events()) == 5
+    assert len(audit.read_events()) == len(scenarios)
 
     next(button for button in app.button if button.label == "Record review").click().run()
     assert any("Confirmation is required" in box.value for box in app.error)
-    assert len(audit.read_events()) == 5
+    assert len(audit.read_events()) == len(scenarios)
 
     app.radio[0].set_value("Request further review")
     app.checkbox[0].check()
@@ -56,7 +61,7 @@ def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
     assert not app.exception
     assert app.session_state["assessment"]["report"]["decision"] == original_decision
     events = audit.read_events()
-    assert len(events) == 6
+    assert len(events) == len(scenarios) + 1
     assert events[-1]["event_type"] == "human_review"
     assert events[-1]["data"]["assessment_event_id"] == events[-2]["event_id"]
     assert events[-1]["data"]["action"] == "Request further review"
@@ -66,5 +71,5 @@ def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
 
     restarted = AppTest.from_file(str(ROOT / "dashboard" / "app.py"), default_timeout=30).run()
     assert not restarted.exception
-    assert any(metric.label == "Recorded events" and metric.value == "6"
+    assert any(metric.label == "Recorded events" and metric.value == str(len(events))
                for metric in restarted.metric)

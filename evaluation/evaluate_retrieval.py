@@ -93,7 +93,7 @@ def evaluate(retriever, method, k=3):
 
 def main():
 
-    retriever = HybridRetriever()
+    retriever = HybridRetriever(Path(__file__).with_name("evidence_development_v1.json"))
 
     metrics = {}
 
