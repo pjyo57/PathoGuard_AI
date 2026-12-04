@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+pydantic>=2,<3
+pyyaml
+pillow
+rank-bm25
+pypdf
+streamlit
+plotly
+pytest
+python-dotenv
+openai
