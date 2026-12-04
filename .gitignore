@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dataset
+data/raw/
+data/processed/
+
+# Model artifacts
+artifacts/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+
+# Experiment tracking
+mlruns/
+mlartifacts/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.DS_Store
