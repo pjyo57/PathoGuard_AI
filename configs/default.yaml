@@ -1,0 +1,50 @@
+project:
+  name: PathoGuard AI
+  version: "0.1.0"
+  seed: 42
+
+data:
+  root: data/raw/SICAPv2
+  image_size: 224
+  split_unit: patient
+
+model:
+  architecture: resnet18
+  pretrained: true
+  classes:
+    - NC
+    - G3
+    - G4
+    - G5
+
+training:
+  batch_size: 32
+  epochs: 5
+  learning_rate: 0.0001
+  optimizer: adamw
+
+decision:
+  confidence_threshold: null
+  entropy_threshold: null
+  require_human_review: true
+
+retrieval:
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  chunk_size_words: 400
+  chunk_overlap_words: 80
+  dense_k: 20
+  sparse_k: 20
+  final_k: 8
+
+agent:
+  max_tool_calls: 10
+  require_review_approval: true
+
+serving:
+  host: "0.0.0.0"
+  port: 8000
+
+monitoring:
+  enabled: true
+  log_predictions: true
+  log_raw_images: false
