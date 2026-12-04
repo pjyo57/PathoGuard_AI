@@ -1,0 +1,66 @@
+[
+  {
+    "id": "E001",
+    "source_id": "S03",
+    "title": "Contemporary grading of prostate cancer",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6337944/",
+    "topic": "G3",
+    "text": "Under modified Gleason grading criteria, pattern 3 carcinoma consists of individually distinguishable glands with well-developed glandular architecture."
+  },
+  {
+    "id": "E002",
+    "source_id": "S01",
+    "title": "2014 ISUP Consensus Conference",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26492179/",
+    "topic": "G4",
+    "text": "Gleason pattern 4 encompasses malignant glandular architectures such as cribriform structures, gland fusion, glomeruloid formations and inadequately developed glands."
+  },
+  {
+    "id": "E003",
+    "source_id": "S01",
+    "title": "2014 ISUP Consensus Conference",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26492179/",
+    "topic": "G5",
+    "text": "Certain solid tumor arrangements and definite comedonecrosis are morphological features associated with Gleason pattern 5."
+  },
+  {
+    "id": "E004",
+    "source_id": "S04",
+    "title": "Prostate Cancer Pathology: Recent Updates and Controversies",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6139855/",
+    "topic": "G3_G4",
+    "text": "A small number of apparently fused or poorly developed glands among otherwise well-formed glands does not by itself justify assigning pattern 4."
+  },
+  {
+    "id": "E005",
+    "source_id": "S02",
+    "title": "2019 ISUP Consensus Conference",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7382533/",
+    "topic": "MIXED_PATTERNS",
+    "text": "Prostate carcinoma grading involves challenges related to the relative quantities of different patterns, tumor architecture and biopsy sampling methods."
+  },
+  {
+    "id": "E006",
+    "source_id": "S05",
+    "title": "Controversial Issues in Gleason and ISUP Grading",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31279442/",
+    "topic": "UNCERTAINTY",
+    "text": "Some prostate cancer grading scenarios lack a strong evidence base and require expert interpretation. Reporting can differ according to specimen type and grading context."
+  },
+  {
+    "id": "E007",
+    "source_id": "S06",
+    "title": "ISUP Grading of Prostate Cancer",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27150257/",
+    "topic": "GRADE_GROUP",
+    "text": "Gleason scores are mapped to five ISUP grade groups. The score combines grading patterns, so an individual histological pattern is not equivalent to a complete grade group."
+  },
+  {
+    "id": "E008",
+    "source_id": "S03",
+    "title": "Contemporary grading of prostate cancer",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6337944/",
+    "topic": "NC",
+    "text": "Contemporary Gleason grading applies to prostate carcinoma. Historical patterns 1 and 2 are no longer routinely assigned under the modified grading framework."
+  }
+]
