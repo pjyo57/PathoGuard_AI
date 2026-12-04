@@ -11,3 +11,4 @@ plotly
 pytest
 python-dotenv
 openai
+graphviz

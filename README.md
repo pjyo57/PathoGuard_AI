@@ -1,44 +1,30 @@
 # PathoGuard AI
 
-An evidence-grounded, human-in-the-loop AI system
-for prostate biopsy assessment.
+PathoGuard AI is an educational research prototype for prostate histopathology assessment. The Streamlit demo takes synthetic patch-class probabilities through schema validation, a reliability gate, literature retrieval, a cited deterministic report and mandatory simulated human review.
 
-## Project Overview
+## Run the demo
 
-PathoGuard AI integrates histopathology image
-classification, uncertainty-aware triage,
-retrieval-augmented generation, controlled agentic
-workflows and reproducible AI deployment.
+From the repository root in a Python environment:
 
-## Dataset
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run dashboard/app.py
+python -m pytest tests/ -v
+```
 
-SICAPv2 prostate histopathology dataset.
+Select a scenario and run the assessment. The quality flag can trigger abstention even at 90% model probability. The historical NC scenario demonstrates a provisional reliability decision with insufficient supporting evidence. A simulated reviewer must confirm the action before it is saved. Assessment and review events are linked by ID in an ignored local JSONL log at `artifacts/audit/events.jsonl`.
 
-## AIP Concepts
+## Evaluation and scope
 
-- Structured outputs and schema validation
-- Semantic and hybrid retrieval
-- Evaluation-driven development
-- Reproducibility and data versioning
-- Model serving and containerization
-- Training-serving consistency
-- CI/CD and evaluation gates
-- Monitoring and drift detection
-- Sovereign AI
-- Model Context Protocol
-- Agentic workflows and human oversight
+- The eight-question retrieval development benchmark is reproducible with `python -m evaluation.evaluate_retrieval`. BM25 achieved an MRR@3 of 1.000 on that benchmark.
+- The demonstration thresholds of 0.80 maximum-probability minimum and 0.60 normalized-entropy maximum are illustrative.
+- The planned SICAPv2 integration requires the exported checkpoint, exact preprocessing, class mapping and patient-disjoint evaluation. Clinical performance and calibration are pending.
+
+The prototype is for research and education. Literature provides general context and each valid assessment requires human review.
 
 ## Team
 
-- Jyothirmai Padavala
-- Arpit Malhotra
+- Jyothirmai Padavala, reliability, retrieval, reporting and dashboard integration
+- Arpit Malhotra, dataset preparation and vision-model integration
 
-## Status
-
-Under development.
-
-## Disclaimer
-
-Research and educational prototype.
-Not clinically validated or intended for
-independent medical diagnosis.
+See [verified checks](reports/dashboard_verification.md) and [agent contributions](reports/agent_log.md).
