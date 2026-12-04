@@ -13,3 +13,7 @@ The five scenarios use synthetic probabilities. The checkpoint and held-out SICA
 ## Expanded corpus verification
 
 The expanded version returned **34 passed** in 9.03 seconds on the same environment. The dashboard regression now covers six synthetic scenarios, including benign literature available and explicitly omitted. See evidence_review.md for the harder retrieval results.
+
+## Browser verification
+
+A headless Chrome smoke test against the running Streamlit app verified the G4 publication link, rejection of an unconfirmed reviewer action, successful confirmed review, downloaded JSON filename and parsed contents, original decision and review linkage, the Evaluation and Audit trail tabs, and a rendered architecture SVG. The check used a separate temporary audit log.
