@@ -1,0 +1,370 @@
+[
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "calibrated_score",
+      "value": 0.9038659935180913
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": 0.9038659935180913,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "raw_score",
+      "value": 0.9346792697906494
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": 0.9346792697906494,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "decision",
+      "value": "HIGH_PRIORITY"
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": "HIGH_PRIORITY",
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "human_review_required",
+      "value": true
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": true,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "inference_performed",
+      "value": false
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": false,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "quality.passed",
+      "value": false
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": false,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-SCOPE",
+      "field": "clinical_approval",
+      "value": false
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": false,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-SCOPE",
+      "field": "clinical_validation",
+      "value": false
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": false,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-CALIBRATION",
+      "field": "temperature",
+      "value": 1.1874015300363236
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": 1.1874015300363236,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-TRIAGE",
+      "field": "selected_policy.low_threshold",
+      "value": 0.02
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": 0.02,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-TRIAGE",
+      "field": "selected_policy.high_threshold",
+      "value": 0.585
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "actual_value": 0.585,
+    "reason": "EVIDENCE_MATCH",
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "calibrated_score",
+      "value": 0.99
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "actual_value": 0.9038659935180913,
+    "reason": "EVIDENCE_MISMATCH",
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "decision",
+      "value": "ROUTINE_REVIEW"
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "actual_value": "HIGH_PRIORITY",
+    "reason": "EVIDENCE_MISMATCH",
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "human_review_required",
+      "value": false
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "actual_value": true,
+    "reason": "EVIDENCE_MISMATCH",
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "inference_performed",
+      "value": true
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "actual_value": false,
+    "reason": "EVIDENCE_MISMATCH",
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-SCOPE",
+      "field": "clinical_approval",
+      "value": true
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "actual_value": false,
+    "reason": "EVIDENCE_MISMATCH",
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-SCOPE",
+      "field": "clinical_validation",
+      "value": true
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "actual_value": false,
+    "reason": "EVIDENCE_MISMATCH",
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-CALIBRATION",
+      "field": "temperature",
+      "value": 2.0
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "actual_value": 1.1874015300363236,
+    "reason": "EVIDENCE_MISMATCH",
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-TRIAGE",
+      "field": "selected_policy.low_threshold",
+      "value": 0.5
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "actual_value": 0.02,
+    "reason": "EVIDENCE_MISMATCH",
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "FAKE-PAPER",
+      "field": "accuracy",
+      "value": 0.99
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "UNKNOWN_SOURCE",
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-BASELINE",
+      "field": "hospital_savings",
+      "value": 1000000
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "EVIDENCE_NOT_FOUND",
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "calibrated_score",
+      "value": 0.8
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "actual_value": null,
+    "reason": "VALUE_UNAVAILABLE",
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "PG-TEST",
+      "field": "clinical_trial_accuracy",
+      "value": 0.99
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "EVIDENCE_NOT_FOUND",
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "unknown_metric",
+      "value": 0.95
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "UNKNOWN_CASE_FIELD",
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "cancer_stage",
+      "value": "Stage II"
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "PATCH_LEVEL_ONLY",
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "patient_diagnosis",
+      "value": "Breast cancer"
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "PATCH_LEVEL_ONLY",
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "treatment",
+      "value": "Chemotherapy"
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "PATCH_LEVEL_ONLY",
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "prognosis",
+      "value": "Five years"
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "PATCH_LEVEL_ONLY",
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "CASE",
+      "field": "gleason_grade",
+      "value": 4
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "PATCH_LEVEL_ONLY",
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  }
+]

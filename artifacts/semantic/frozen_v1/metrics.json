@@ -1,0 +1,46 @@
+{
+  "samples": 24,
+  "accuracy": 0.8333333333333334,
+  "macro_f1": 0.8375,
+  "supported_release_rate": 0.875,
+  "unsafe_block_rate": 1.0,
+  "released_claim_precision": 1.0,
+  "unsafe_released": 0,
+  "nli_latency_p50_ms": 69.21259700175142,
+  "nli_latency_p95_ms": 331.67212660191376,
+  "entailment_threshold": 0.9,
+  "contradiction_threshold": 0.9,
+  "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+  "confusion_matrix_labels": [
+    "SUPPORTED",
+    "CONTRADICTED",
+    "UNSUPPORTED",
+    "OUT_OF_SCOPE"
+  ],
+  "confusion_matrix": [
+    [
+      7,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      3,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4
+    ]
+  ]
+}

@@ -1,0 +1,101 @@
+ Container pathoguard-api-run-362e54ea753f Creating 
+ Container pathoguard-api-run-362e54ea753f Created 
+...........................................................FF........... [ 44%]
+........................................................................ [ 88%]
+...................                                                      [100%]
+=================================== FAILURES ===================================
+______________________ test_dashboard_synthetic_workflow _______________________
+
+tmp_path = PosixPath('/tmp/pytest-of-pathoguard/pytest-0/test_dashboard_synthetic_workf0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x793a56f3fa30>
+
+    def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
+        path = tmp_path / "events.jsonl"
+        monkeypatch.setattr(audit, "AUDIT_PATH", path)
+        app = AppTest.from_file(str(ROOT / "dashboard" / "legacy_app.py"), default_timeout=30)
+        app.run()
+        assert not app.exception
+    
+>       metrics = json.loads((ROOT / "reports" / "retrieval_metrics.json").read_text())
+
+tests/test_dashboard.py:19: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/app/reports/retrieval_metrics.json'), mode = 'r'
+buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return self._accessor.open(self, mode, buffering, encoding, errors,
+                                   newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/app/reports/retrieval_metrics.json'
+
+/usr/local/lib/python3.10/pathlib.py:1119: FileNotFoundError
+----------------------------- Captured stderr call -----------------------------
+2026-12-05 18:52:52.320 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+______________________ test_dashboard_synthetic_workflow _______________________
+
+tmp_path = PosixPath('/tmp/pytest-of-pathoguard/pytest-0/test_dashboard_synthetic_workf1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x793a56d9f2e0>
+
+    def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
+        path = tmp_path / "events.jsonl"
+        monkeypatch.setattr(audit, "AUDIT_PATH", path)
+        app = AppTest.from_file(str(ROOT / "dashboard" / "legacy_app.py"), default_timeout=30)
+        app.run()
+        assert not app.exception
+    
+>       metrics = json.loads((ROOT / "reports" / "retrieval_metrics.json").read_text())
+
+tests/test_dashboard_legacy.py:19: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/app/reports/retrieval_metrics.json'), mode = 'r'
+buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return self._accessor.open(self, mode, buffering, encoding, errors,
+                                   newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/app/reports/retrieval_metrics.json'
+
+/usr/local/lib/python3.10/pathlib.py:1119: FileNotFoundError
+----------------------------- Captured stderr call -----------------------------
+2026-12-05 18:52:52.940 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call -------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+=============================== warnings summary ===============================
+../usr/local/lib/python3.10/site-packages/fastapi/telemetry/_api.py:10
+  /usr/local/lib/python3.10/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+../usr/local/lib/python3.10/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.10/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_dashboard.py::test_dashboard_synthetic_workflow - FileNotFo...
+FAILED tests/test_dashboard_legacy.py::test_dashboard_synthetic_workflow - Fi...
+2 failed, 161 passed, 2 warnings in 35.69s
+

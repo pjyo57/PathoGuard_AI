@@ -1,0 +1,27 @@
+{
+  "runs": [
+    {
+      "run": 1,
+      "ready_seconds": 14.4912,
+      "assessment_ready": true,
+      "evidence_initialized": false
+    },
+    {
+      "run": 2,
+      "ready_seconds": 9.5825,
+      "assessment_ready": true,
+      "evidence_initialized": false
+    },
+    {
+      "run": 3,
+      "ready_seconds": 9.5153,
+      "assessment_ready": true,
+      "evidence_initialized": false
+    }
+  ],
+  "mean_seconds": 11.196333333333333,
+  "median_seconds": 9.5825,
+  "min_seconds": 9.5153,
+  "max_seconds": 14.4912,
+  "scope": "Container restart to assessment readiness; excludes image build, download and lazy evidence initialization."
+}

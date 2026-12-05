@@ -1,0 +1,82 @@
+name: pathoguard
+
+services:
+
+  api:
+    image: pathoguard:1.0.0
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    env_file:
+      - .env
+
+    ports:
+      - "127.0.0.1:18000:8000"
+
+    volumes:
+      - ./supplied_model/model.pt:/app/supplied_model/model.pt:ro
+      - ./supplied_model/nli:/app/supplied_model/nli:ro
+      - ./data/pcam:/app/data/pcam:ro
+      - ./artifacts:/app/artifacts:ro
+      - audit_data:/app/artifacts/audit
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=20)"
+      interval: 30s
+      timeout: 25s
+      start_period: 90s
+      retries: 3
+
+    restart: "no"
+
+  dashboard:
+    image: pathoguard:1.0.0
+
+    environment:
+      PATHOGUARD_BACKEND: api
+      PATHOGUARD_API_URL: http://api:8000
+
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - dashboard/app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+      - --server.maxUploadSize=2
+      - --server.headless=true
+
+    ports:
+      - "127.0.0.1:18501:8501"
+
+    volumes:
+      - ./data/pcam:/app/data/pcam:ro
+      - ./artifacts:/app/artifacts:ro
+      - audit_data:/app/artifacts/audit
+
+    depends_on:
+      api:
+        condition: service_healthy
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=5)"
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      retries: 3
+
+    restart: "no"
+
+volumes:
+  audit_data:

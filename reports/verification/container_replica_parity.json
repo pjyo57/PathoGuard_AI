@@ -1,0 +1,26 @@
+[
+  {
+    "patch_index": 350,
+    "primary_score": 0.013967473411662976,
+    "replica_score": 0.013967473411662976,
+    "absolute_difference": 0.0,
+    "decision": "ROUTINE_REVIEW",
+    "passed": true
+  },
+  {
+    "patch_index": 9,
+    "primary_score": 0.03934651637591436,
+    "replica_score": 0.03934651637591436,
+    "absolute_difference": 0.0,
+    "decision": "UNCERTAIN_REVIEW",
+    "passed": true
+  },
+  {
+    "patch_index": 26,
+    "primary_score": 0.9038659935180913,
+    "replica_score": 0.9038659935180913,
+    "absolute_difference": 0.0,
+    "decision": "HIGH_PRIORITY",
+    "passed": true
+  }
+]

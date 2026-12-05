@@ -1,0 +1,332 @@
+[
+  {
+    "id": "PG-BASELINE",
+    "topic": "baseline",
+    "title": "Independent test baseline",
+    "source": "artifacts/baseline/test_2000_metrics.json",
+    "source_type": "internal_experiment",
+    "text": "Independent test baseline. Baseline ResNet50 test performance. Accuracy, AUROC, sensitivity, specificity, precision, F1 score and false negatives. {\"model\": \"resnet50\", \"split\": \"test\", \"samples\": 2000, \"seed\": 42, \"threshold\": 0.5, \"accuracy\": 0.874, \"auroc\": 0.959755, \"precision\": 0.942080378250591, \"sensitivity\": 0.797, \"specificity\": 0.951, \"f1\": 0.8634886240520043, \"brier score\": 0.09094439950020934, \"log loss\": 0.2951006490036539, \"true negatives\": 951, \"false positives\": 49, \"false negatives\": 203, \"true positives\": 797, \"elapsed seconds\": 149.81446220600264, \"images per second\": 13.349846006521696, \"prediction fingerprint\": \"1d60e65a74f45ee7c1f1388f0f381d5771e2bb644e7515cfee972369c8765ad9\"}",
+    "data": {
+      "model": "resnet50",
+      "split": "test",
+      "samples": 2000,
+      "seed": 42,
+      "threshold": 0.5,
+      "accuracy": 0.874,
+      "auroc": 0.959755,
+      "precision": 0.942080378250591,
+      "sensitivity": 0.797,
+      "specificity": 0.951,
+      "f1": 0.8634886240520043,
+      "brier_score": 0.09094439950020934,
+      "log_loss": 0.2951006490036539,
+      "true_negatives": 951,
+      "false_positives": 49,
+      "false_negatives": 203,
+      "true_positives": 797,
+      "elapsed_seconds": 149.81446220600264,
+      "images_per_second": 13.349846006521696,
+      "prediction_fingerprint": "1d60e65a74f45ee7c1f1388f0f381d5771e2bb644e7515cfee972369c8765ad9"
+    }
+  },
+  {
+    "id": "PG-CALIBRATION",
+    "topic": "calibration",
+    "title": "Temperature scaling experiment",
+    "source": "artifacts/calibration/calibration.json",
+    "source_type": "internal_experiment",
+    "text": "Temperature scaling experiment. Temperature scaling experiment. Calibration temperature, expected calibration error, ECE, Brier score and negative log likelihood. {\"method\": \"temperature scaling\", \"temperature\": 1.1874015300363236, \"fit samples\": 1000, \"policy samples\": 1000, \"seed\": 42, \"before\": {\"nll\": 0.286101440877462, \"brier score\": 0.08646743933994126, \"ece\": 0.05298870725177812, \"auroc\": 0.9560918243672974}, \"after\": {\"nll\": 0.2783806790372521, \"brier score\": 0.08516556242642372, \"ece\": 0.0455345748247068, \"auroc\": 0.9560918243672974}}",
+    "data": {
+      "method": "temperature_scaling",
+      "temperature": 1.1874015300363236,
+      "fit_samples": 1000,
+      "policy_samples": 1000,
+      "seed": 42,
+      "before": {
+        "nll": 0.286101440877462,
+        "brier_score": 0.08646743933994126,
+        "ece": 0.05298870725177812,
+        "auroc": 0.9560918243672974
+      },
+      "after": {
+        "nll": 0.2783806790372521,
+        "brier_score": 0.08516556242642372,
+        "ece": 0.0455345748247068,
+        "auroc": 0.9560918243672974
+      }
+    }
+  },
+  {
+    "id": "PG-TRIAGE",
+    "topic": "triage",
+    "title": "Fitted risk-aware triage policy",
+    "source": "artifacts/triage/triage_policy.json",
+    "source_type": "internal_experiment",
+    "text": "Fitted risk-aware triage policy. Validation-selected risk-aware triage policy. Selected low and high thresholds, review costs and uncertainty handling. {\"policy version\": \"pathoguard-triage-v1\", \"selection split\": \"validation policy subset\", \"samples\": 1000, \"temperature\": 1.1874015300363236, \"costs\": {\"false negative\": 100, \"false positive\": 5, \"detailed review\": 2}, \"constraints\": {\"minimum positive capture\": 0.95, \"minimum high priority precision\": 0.9}, \"selected policy\": {\"low threshold\": 0.02, \"high threshold\": 0.585, \"routine\": 152.0, \"uncertain\": 434.0, \"high priority\": 414.0, \"missed positive\": 2.0, \"false high priority\": 21.0, \"true high priority\": 393.0, \"positive capture rate\": 0.9959919839679359, \"high priority precision\": 0.9492753623188406, \"abstention rate\": 0.434, \"escalated fraction\": 0.848, \"total cost\": 1173.0, \"cost per patch\": 1.173}, \"human review required\": true, \"clinical validation\": false}",
+    "data": {
+      "policy_version": "pathoguard-triage-v1",
+      "selection_split": "validation_policy_subset",
+      "samples": 1000,
+      "temperature": 1.1874015300363236,
+      "costs": {
+        "false_negative": 100,
+        "false_positive": 5,
+        "detailed_review": 2
+      },
+      "constraints": {
+        "minimum_positive_capture": 0.95,
+        "minimum_high_priority_precision": 0.9
+      },
+      "selected_policy": {
+        "low_threshold": 0.02,
+        "high_threshold": 0.585,
+        "routine": 152.0,
+        "uncertain": 434.0,
+        "high_priority": 414.0,
+        "missed_positive": 2.0,
+        "false_high_priority": 21.0,
+        "true_high_priority": 393.0,
+        "positive_capture_rate": 0.9959919839679359,
+        "high_priority_precision": 0.9492753623188406,
+        "abstention_rate": 0.434,
+        "escalated_fraction": 0.848,
+        "total_cost": 1173.0,
+        "cost_per_patch": 1.173
+      },
+      "human_review_required": true,
+      "clinical_validation": false
+    }
+  },
+  {
+    "id": "PG-TEST",
+    "topic": "evaluation",
+    "title": "Independent test policy evaluation",
+    "source": "artifacts/triage/test_evaluation.json",
+    "source_type": "internal_experiment",
+    "text": "Independent test policy evaluation. Held-out test split evaluation of PathoGuard triage. Positive capture rate, positive patches assigned routine review, missed positives, high priority precision, simulated cost reduction and review workload. The missed_positive field counts positive patches assigned routine review. The cost_reduction_pct field represents simulated cost reduction in percent. The positive_capture field represents the fraction of positive patches escalated to uncertain or high priority review. {\"split\": \"test\", \"samples\": 2000, \"temperature\": 1.1874015300363236, \"calibration before\": {\"nll\": 0.2951006490036539, \"brier\": 0.09094439950020934, \"ece\": 0.07361836169287564, \"auroc\": 0.959755}, \"calibration after\": {\"nll\": 0.2906623973147216, \"brier\": 0.08996385450623166, \"ece\": 0.07285854286609345, \"auroc\": 0.959755}, \"policies\": [{\"policy\": \"default 0.5\", \"routine\": 1154, \"uncertain\": 0, \"high priority\": 846, \"missed positive\": 203, \"false high priority\": 49, \"positive capture\": 0.7969999999999999, \"high priority precision\": 0.942080378250591, \"escalated fraction\": 0.423, \"cost per patch\": 10.2725, \"cost reduction pct\": 0.0}, {\"policy\": \"f1 optimal\", \"routine\": 1018, \"uncertain\": 0, \"high priority\": 982, \"missed positive\": 119, \"false high priority\": 101, \"positive capture\": 0.881, \"high priority precision\": 0.8971486761710794, \"escalated fraction\": 0.491, \"cost per patch\": 6.2025, \"cost reduction pct\": 39.62034558286689}, {\"policy\": \"cost optimal\", \"routine\": 422, \"uncertain\": 0, \"high priority\": 1578, \"missed positive\": 6, \"false high priority\": 584, \"positive capture\": 0.994, \"high priority precision\": 0.6299112801013942, \"escalated fraction\": 0.789, \"cost per patch\": 1.76, \"cost reduction pct\": 82.86687758578731}, {\"policy\": \"pathoguard triage\", \"routine\": 283, \"uncertain\": 936, \"high priority\": 781, \"missed positive\": 3, \"false high priority\": 32, \"positive capture\": 0.997, \"high priority precision\": 0.9590268886043534, \"escalated fraction\": 0.8585, \"cost per patch\": 1.166, \"cost reduction pct\": 88.64930640058408}]}",
+    "data": {
+      "split": "test",
+      "samples": 2000,
+      "temperature": 1.1874015300363236,
+      "calibration_before": {
+        "nll": 0.2951006490036539,
+        "brier": 0.09094439950020934,
+        "ece": 0.07361836169287564,
+        "auroc": 0.959755
+      },
+      "calibration_after": {
+        "nll": 0.2906623973147216,
+        "brier": 0.08996385450623166,
+        "ece": 0.07285854286609345,
+        "auroc": 0.959755
+      },
+      "policies": [
+        {
+          "policy": "default_0.5",
+          "routine": 1154,
+          "uncertain": 0,
+          "high_priority": 846,
+          "missed_positive": 203,
+          "false_high_priority": 49,
+          "positive_capture": 0.7969999999999999,
+          "high_priority_precision": 0.942080378250591,
+          "escalated_fraction": 0.423,
+          "cost_per_patch": 10.2725,
+          "cost_reduction_pct": 0.0
+        },
+        {
+          "policy": "f1_optimal",
+          "routine": 1018,
+          "uncertain": 0,
+          "high_priority": 982,
+          "missed_positive": 119,
+          "false_high_priority": 101,
+          "positive_capture": 0.881,
+          "high_priority_precision": 0.8971486761710794,
+          "escalated_fraction": 0.491,
+          "cost_per_patch": 6.2025,
+          "cost_reduction_pct": 39.62034558286689
+        },
+        {
+          "policy": "cost_optimal",
+          "routine": 422,
+          "uncertain": 0,
+          "high_priority": 1578,
+          "missed_positive": 6,
+          "false_high_priority": 584,
+          "positive_capture": 0.994,
+          "high_priority_precision": 0.6299112801013942,
+          "escalated_fraction": 0.789,
+          "cost_per_patch": 1.76,
+          "cost_reduction_pct": 82.86687758578731
+        },
+        {
+          "policy": "pathoguard_triage",
+          "routine": 283,
+          "uncertain": 936,
+          "high_priority": 781,
+          "missed_positive": 3,
+          "false_high_priority": 32,
+          "positive_capture": 0.997,
+          "high_priority_precision": 0.9590268886043534,
+          "escalated_fraction": 0.8585,
+          "cost_per_patch": 1.166,
+          "cost_reduction_pct": 88.64930640058408
+        }
+      ]
+    }
+  },
+  {
+    "id": "PG-QUALITY",
+    "topic": "quality",
+    "title": "Image quality gate policy",
+    "source": "artifacts/robustness/quality_policy.json",
+    "source_type": "internal_experiment",
+    "text": "Image quality gate policy. Image quality gate. Sharpness, contrast, brightness, tissue fraction and quality failure thresholds. {\"version\": \"quality-gate-v1\", \"reference split\": \"validation\", \"samples\": 1000, \"seed\": 42, \"thresholds\": {\"min sharpness\": 570.8529227754806, \"min contrast\": 15.915146307715878, \"min brightness\": 77.30108235677083, \"max brightness\": 238.60392035590277, \"min tissue\": 0.07795681423611112}, \"clinical validation\": false}",
+    "data": {
+      "version": "quality-gate-v1",
+      "reference_split": "validation",
+      "samples": 1000,
+      "seed": 42,
+      "thresholds": {
+        "min_sharpness": 570.8529227754806,
+        "min_contrast": 15.915146307715878,
+        "min_brightness": 77.30108235677083,
+        "max_brightness": 238.60392035590277,
+        "min_tissue": 0.07795681423611112
+      },
+      "clinical_validation": false
+    }
+  },
+  {
+    "id": "PG-SKEW",
+    "topic": "reproducibility",
+    "title": "Preprocessing skew experiment",
+    "source": "artifacts/robustness/preprocessing_skew.json",
+    "source_type": "internal_experiment",
+    "text": "Preprocessing skew experiment. Incorrect normalization and preprocessing training-serving skew experiment. The triage_flip_rate field represents the fraction of triage decisions changed under incorrect normalization. Classification flip rate, probability shift and contract enforcement. {\"experiment\": \"preprocessing skew\", \"samples\": 200, \"split\": \"validation\", \"torch version\": \"2.8.0+cpu\", \"legacy parity max abs error\": 2.0265579223632812e-06, \"legacy parity pass\": true, \"clean\": {\"auroc\": 0.9556828459451311, \"missed positive\": 2, \"positive capture\": 0.9813084112149533, \"routine\": 33, \"uncertain\": 76, \"high priority\": 91}, \"incorrect normalization\": {\"auroc\": 0.43874987438448393, \"missed positive\": 105, \"positive capture\": 0.01869158878504673, \"routine\": 197, \"uncertain\": 3, \"high priority\": 0}, \"mean probability shift\": 0.4793621003627777, \"classification flip rate\": 0.49, \"triage flip rate\": 0.84, \"contract guard blocked skew\": true}",
+    "data": {
+      "experiment": "preprocessing_skew",
+      "samples": 200,
+      "split": "validation",
+      "torch_version": "2.8.0+cpu",
+      "legacy_parity_max_abs_error": 2.0265579223632812e-06,
+      "legacy_parity_pass": true,
+      "clean": {
+        "auroc": 0.9556828459451311,
+        "missed_positive": 2,
+        "positive_capture": 0.9813084112149533,
+        "routine": 33,
+        "uncertain": 76,
+        "high_priority": 91
+      },
+      "incorrect_normalization": {
+        "auroc": 0.43874987438448393,
+        "missed_positive": 105,
+        "positive_capture": 0.01869158878504673,
+        "routine": 197,
+        "uncertain": 3,
+        "high_priority": 0
+      },
+      "mean_probability_shift": 0.4793621003627777,
+      "classification_flip_rate": 0.49,
+      "triage_flip_rate": 0.84,
+      "contract_guard_blocked_skew": true
+    }
+  },
+  {
+    "id": "PG-ROBUSTNESS",
+    "topic": "robustness",
+    "title": "Image corruption stress experiment",
+    "source": "artifacts/robustness/stress_test.json",
+    "source_type": "internal_experiment",
+    "text": "Image corruption stress experiment. Image corruption stress testing. Blur, brightness, darkness, noise, color shift, blank images and quality rejection. [{\"scenario\": \"clean\", \"samples\": 200, \"auroc unguarded\": 0.9438596491228068, \"quality rejected\": 5, \"quality rejection rate\": 0.025, \"missed without gate\": 1, \"missed with gate\": 1, \"positive capture without gate\": 0.9904761904761905, \"positive capture with gate\": 0.9904761904761905}, {\"scenario\": \"blur\", \"samples\": 200, \"auroc unguarded\": 0.5851629072681704, \"quality rejected\": 200, \"quality rejection rate\": 1.0, \"missed without gate\": 6, \"missed with gate\": 0, \"positive capture without gate\": 0.9428571428571428, \"positive capture with gate\": 1.0}, {\"scenario\": \"bright\", \"samples\": 200, \"auroc unguarded\": 0.8933333333333333, \"quality rejected\": 48, \"quality rejection rate\": 0.24, \"missed without gate\": 3, \"missed with gate\": 1, \"positive capture without gate\": 0.9714285714285714, \"positive capture with gate\": 0.9904761904761905}, {\"scenario\": \"dark\", \"samples\": 200, \"auroc unguarded\": 0.9202005012531328, \"quality rejected\": 160, \"quality rejection rate\": 0.8, \"missed without gate\": 2, \"missed with gate\": 0, \"positive capture without gate\": 0.9809523809523809, \"positive capture with gate\": 1.0}, {\"scenario\": \"color shift\", \"samples\": 200, \"auroc unguarded\": 0.907468671679198, \"quality rejected\": 8, \"quality rejection rate\": 0.04, \"missed without gate\": 3, \"missed with gate\": 3, \"positive capture without gate\": 0.9714285714285714, \"positive capture with gate\": 0.9714285714285714}, {\"scenario\": \"noise\", \"samples\": 200, \"auroc unguarded\": 0.7874686716791979, \"quality rejected\": 2, \"quality rejection rate\": 0.01, \"missed without gate\": 1, \"missed with gate\": 1, \"positive capture without gate\": 0.9904761904761905, \"positive capture with gate\": 0.9904761904761905}, {\"scenario\": \"blank\", \"samples\": 200, \"auroc unguarded\": 0.5, \"quality rejected\": 200, \"quality rejection rate\": 1.0, \"missed without gate\": 105, \"missed with gate\": 0, \"positive capture without gate\": 0.0, \"positive capture with gate\": 1.0}]",
+    "data": [
+      {
+        "scenario": "clean",
+        "samples": 200,
+        "auroc_unguarded": 0.9438596491228068,
+        "quality_rejected": 5,
+        "quality_rejection_rate": 0.025,
+        "missed_without_gate": 1,
+        "missed_with_gate": 1,
+        "positive_capture_without_gate": 0.9904761904761905,
+        "positive_capture_with_gate": 0.9904761904761905
+      },
+      {
+        "scenario": "blur",
+        "samples": 200,
+        "auroc_unguarded": 0.5851629072681704,
+        "quality_rejected": 200,
+        "quality_rejection_rate": 1.0,
+        "missed_without_gate": 6,
+        "missed_with_gate": 0,
+        "positive_capture_without_gate": 0.9428571428571428,
+        "positive_capture_with_gate": 1.0
+      },
+      {
+        "scenario": "bright",
+        "samples": 200,
+        "auroc_unguarded": 0.8933333333333333,
+        "quality_rejected": 48,
+        "quality_rejection_rate": 0.24,
+        "missed_without_gate": 3,
+        "missed_with_gate": 1,
+        "positive_capture_without_gate": 0.9714285714285714,
+        "positive_capture_with_gate": 0.9904761904761905
+      },
+      {
+        "scenario": "dark",
+        "samples": 200,
+        "auroc_unguarded": 0.9202005012531328,
+        "quality_rejected": 160,
+        "quality_rejection_rate": 0.8,
+        "missed_without_gate": 2,
+        "missed_with_gate": 0,
+        "positive_capture_without_gate": 0.9809523809523809,
+        "positive_capture_with_gate": 1.0
+      },
+      {
+        "scenario": "color_shift",
+        "samples": 200,
+        "auroc_unguarded": 0.907468671679198,
+        "quality_rejected": 8,
+        "quality_rejection_rate": 0.04,
+        "missed_without_gate": 3,
+        "missed_with_gate": 3,
+        "positive_capture_without_gate": 0.9714285714285714,
+        "positive_capture_with_gate": 0.9714285714285714
+      },
+      {
+        "scenario": "noise",
+        "samples": 200,
+        "auroc_unguarded": 0.7874686716791979,
+        "quality_rejected": 2,
+        "quality_rejection_rate": 0.01,
+        "missed_without_gate": 1,
+        "missed_with_gate": 1,
+        "positive_capture_without_gate": 0.9904761904761905,
+        "positive_capture_with_gate": 0.9904761904761905
+      },
+      {
+        "scenario": "blank",
+        "samples": 200,
+        "auroc_unguarded": 0.5,
+        "quality_rejected": 200,
+        "quality_rejection_rate": 1.0,
+        "missed_without_gate": 105,
+        "missed_with_gate": 0,
+        "positive_capture_without_gate": 0.0,
+        "positive_capture_with_gate": 1.0
+      }
+    ]
+  },
+  {
+    "id": "PG-SCOPE",
+    "topic": "limitations",
+    "title": "PathoGuard intended use and limitations",
+    "source": "PathoGuard research prototype policy",
+    "source_type": "internal_policy",
+    "text": "PathoGuard intended use and limitations. Intended use and limitations. Clinical validation, clinical approval, patient diagnosis, cancer staging, chemotherapy, prognosis, treatment and mandatory human review. PathoGuard performs binary patch-level review prioritization using PatchCamelyon. It does not establish patient-level diagnosis, cancer stage, prognosis or treatment. All assessments require human review. The system has not been clinically validated or approved for clinical use."
+  }
+]

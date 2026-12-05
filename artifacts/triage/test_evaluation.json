@@ -1,0 +1,71 @@
+{
+  "split": "test",
+  "samples": 2000,
+  "temperature": 1.1874015300363236,
+  "calibration_before": {
+    "nll": 0.2951006490036539,
+    "brier": 0.09094439950020934,
+    "ece": 0.07361836169287564,
+    "auroc": 0.959755
+  },
+  "calibration_after": {
+    "nll": 0.2906623973147216,
+    "brier": 0.08996385450623166,
+    "ece": 0.07285854286609345,
+    "auroc": 0.959755
+  },
+  "policies": [
+    {
+      "policy": "default_0.5",
+      "routine": 1154,
+      "uncertain": 0,
+      "high_priority": 846,
+      "missed_positive": 203,
+      "false_high_priority": 49,
+      "positive_capture": 0.7969999999999999,
+      "high_priority_precision": 0.942080378250591,
+      "escalated_fraction": 0.423,
+      "cost_per_patch": 10.2725,
+      "cost_reduction_pct": 0.0
+    },
+    {
+      "policy": "f1_optimal",
+      "routine": 1018,
+      "uncertain": 0,
+      "high_priority": 982,
+      "missed_positive": 119,
+      "false_high_priority": 101,
+      "positive_capture": 0.881,
+      "high_priority_precision": 0.8971486761710794,
+      "escalated_fraction": 0.491,
+      "cost_per_patch": 6.2025,
+      "cost_reduction_pct": 39.62034558286689
+    },
+    {
+      "policy": "cost_optimal",
+      "routine": 422,
+      "uncertain": 0,
+      "high_priority": 1578,
+      "missed_positive": 6,
+      "false_high_priority": 584,
+      "positive_capture": 0.994,
+      "high_priority_precision": 0.6299112801013942,
+      "escalated_fraction": 0.789,
+      "cost_per_patch": 1.76,
+      "cost_reduction_pct": 82.86687758578731
+    },
+    {
+      "policy": "pathoguard_triage",
+      "routine": 283,
+      "uncertain": 936,
+      "high_priority": 781,
+      "missed_positive": 3,
+      "false_high_priority": 32,
+      "positive_capture": 0.997,
+      "high_priority_precision": 0.9590268886043534,
+      "escalated_fraction": 0.8585,
+      "cost_per_patch": 1.166,
+      "cost_reduction_pct": 88.64930640058408
+    }
+  ]
+}

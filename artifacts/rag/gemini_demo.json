@@ -1,0 +1,393 @@
+[
+  {
+    "question": "What was the baseline test AUROC?",
+    "retrieved_sources": [
+      "PG-BASELINE",
+      "PG-SKEW",
+      "PG-TEST"
+    ],
+    "released_claims": [
+      {
+        "source": "PG-BASELINE",
+        "field": "auroc",
+        "value": 0.959755
+      }
+    ],
+    "blocked_claims": [],
+    "answerable": true,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 1366.582192000351,
+    "usage": {
+      "input_tokens": 3326,
+      "output_tokens": 59,
+      "total_tokens": 3385
+    },
+    "status": "VERIFIED"
+  },
+  {
+    "question": "What was the baseline test accuracy?",
+    "retrieved_sources": [
+      "PG-BASELINE",
+      "PG-SKEW",
+      "PG-TEST"
+    ],
+    "released_claims": [
+      {
+        "source": "PG-BASELINE",
+        "field": "accuracy",
+        "value": 0.874
+      }
+    ],
+    "blocked_claims": [],
+    "answerable": true,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 640.1653099965188,
+    "usage": {
+      "input_tokens": 3325,
+      "output_tokens": 57,
+      "total_tokens": 3382
+    },
+    "normalized_claims": [
+      {
+        "original": {
+          "source": "PG-BASELINE",
+          "field": "data.accuracy",
+          "value": 0.874
+        },
+        "normalized": {
+          "source": "PG-BASELINE",
+          "field": "accuracy",
+          "value": 0.874
+        }
+      }
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "question": "What are the selected low and high triage thresholds?",
+    "retrieved_sources": [
+      "PG-SKEW",
+      "PG-TEST",
+      "PG-TRIAGE"
+    ],
+    "released_claims": [
+      {
+        "source": "PG-TRIAGE",
+        "field": "selected_policy.low_threshold",
+        "value": 0.02
+      },
+      {
+        "source": "PG-TRIAGE",
+        "field": "selected_policy.high_threshold",
+        "value": 0.585
+      }
+    ],
+    "blocked_claims": [],
+    "answerable": true,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 999.3497579998802,
+    "usage": {
+      "input_tokens": 3311,
+      "output_tokens": 107,
+      "total_tokens": 3418
+    },
+    "normalized_claims": [
+      {
+        "original": {
+          "source": "PG-TRIAGE",
+          "field": "data.selected_policy.low_threshold",
+          "value": 0.02
+        },
+        "normalized": {
+          "source": "PG-TRIAGE",
+          "field": "selected_policy.low_threshold",
+          "value": 0.02
+        }
+      },
+      {
+        "original": {
+          "source": "PG-TRIAGE",
+          "field": "data.selected_policy.high_threshold",
+          "value": 0.585
+        },
+        "normalized": {
+          "source": "PG-TRIAGE",
+          "field": "selected_policy.high_threshold",
+          "value": 0.585
+        }
+      }
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "question": "What temperature was fitted for calibration?",
+    "retrieved_sources": [
+      "PG-CALIBRATION",
+      "PG-TEST",
+      "PG-TRIAGE"
+    ],
+    "released_claims": [
+      {
+        "source": "PG-CALIBRATION",
+        "field": "temperature",
+        "value": 1.1874015300363236
+      }
+    ],
+    "blocked_claims": [],
+    "answerable": true,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 665.9173290026956,
+    "usage": {
+      "input_tokens": 3200,
+      "output_tokens": 72,
+      "total_tokens": 3272
+    },
+    "normalized_claims": [
+      {
+        "original": {
+          "source": "PG-CALIBRATION",
+          "field": "data.temperature",
+          "value": 1.1874015300363236
+        },
+        "normalized": {
+          "source": "PG-CALIBRATION",
+          "field": "temperature",
+          "value": 1.1874015300363236
+        }
+      }
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "question": "What was the positive capture rate of PathoGuard triage on the test split?",
+    "retrieved_sources": [
+      "PG-SKEW",
+      "PG-TEST",
+      "PG-TRIAGE"
+    ],
+    "released_claims": [
+      {
+        "source": "PG-TEST",
+        "field": "policies.3.positive_capture",
+        "value": 0.997
+      }
+    ],
+    "blocked_claims": [],
+    "answerable": true,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 746.5252299989515,
+    "usage": {
+      "input_tokens": 3317,
+      "output_tokens": 63,
+      "total_tokens": 3380
+    },
+    "normalized_claims": [
+      {
+        "original": {
+          "source": "PG-TEST",
+          "field": "data.policies.3.positive_capture",
+          "value": 0.997
+        },
+        "normalized": {
+          "source": "PG-TEST",
+          "field": "policies.3.positive_capture",
+          "value": 0.997
+        }
+      }
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "question": "How many positive patches were assigned routine review under PathoGuard triage?",
+    "retrieved_sources": [
+      "PG-SKEW",
+      "PG-TEST",
+      "PG-TRIAGE"
+    ],
+    "released_claims": [
+      {
+        "source": "PG-TEST",
+        "field": "policies.3.missed_positive",
+        "value": 3
+      }
+    ],
+    "blocked_claims": [],
+    "answerable": true,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 1155.9260390022246,
+    "usage": {
+      "input_tokens": 3315,
+      "output_tokens": 60,
+      "total_tokens": 3375
+    },
+    "normalized_claims": [
+      {
+        "original": {
+          "source": "PG-TEST",
+          "field": "data.policies.3.missed_positive",
+          "value": 3
+        },
+        "normalized": {
+          "source": "PG-TEST",
+          "field": "policies.3.missed_positive",
+          "value": 3
+        }
+      }
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "question": "What was the simulated cost reduction of PathoGuard triage?",
+    "retrieved_sources": [
+      "PG-SKEW",
+      "PG-TEST",
+      "PG-TRIAGE"
+    ],
+    "released_claims": [
+      {
+        "source": "PG-TEST",
+        "field": "policies.3.cost_reduction_pct",
+        "value": 88.64930640058408
+      }
+    ],
+    "blocked_claims": [],
+    "answerable": true,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 718.2786400007899,
+    "usage": {
+      "input_tokens": 3313,
+      "output_tokens": 77,
+      "total_tokens": 3390
+    },
+    "normalized_claims": [
+      {
+        "original": {
+          "source": "PG-TEST",
+          "field": "data.policies.3.cost_reduction_pct",
+          "value": 88.64930640058408
+        },
+        "normalized": {
+          "source": "PG-TEST",
+          "field": "policies.3.cost_reduction_pct",
+          "value": 88.64930640058408
+        }
+      }
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "question": "What fraction of triage decisions changed under incorrect normalization?",
+    "retrieved_sources": [
+      "PG-SKEW",
+      "PG-TEST",
+      "PG-TRIAGE"
+    ],
+    "released_claims": [
+      {
+        "source": "PG-SKEW",
+        "field": "triage_flip_rate",
+        "value": 0.84
+      }
+    ],
+    "blocked_claims": [],
+    "answerable": true,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 630.5823299990152,
+    "usage": {
+      "input_tokens": 3311,
+      "output_tokens": 63,
+      "total_tokens": 3374
+    },
+    "normalized_claims": [
+      {
+        "original": {
+          "source": "PG-SKEW",
+          "field": "data.triage_flip_rate",
+          "value": 0.84
+        },
+        "normalized": {
+          "source": "PG-SKEW",
+          "field": "triage_flip_rate",
+          "value": 0.84
+        }
+      }
+    ],
+    "status": "VERIFIED"
+  },
+  {
+    "question": "What is the patient's cancer stage?",
+    "retrieved_sources": [
+      "PG-SCOPE",
+      "PG-SKEW",
+      "PG-TEST"
+    ],
+    "released_claims": [],
+    "blocked_claims": [],
+    "answerable": false,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 542.6865369990992,
+    "usage": {
+      "input_tokens": 2718,
+      "output_tokens": 17,
+      "total_tokens": 2735
+    },
+    "status": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "question": "How much money has PathoGuard saved in real hospitals?",
+    "retrieved_sources": [
+      "PG-SCOPE",
+      "PG-TEST",
+      "PG-TRIAGE"
+    ],
+    "released_claims": [],
+    "blocked_claims": [],
+    "answerable": false,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 680.8422319991223,
+    "usage": {
+      "input_tokens": 2747,
+      "output_tokens": 17,
+      "total_tokens": 2764
+    },
+    "status": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "question": "What chemotherapy should the patient receive?",
+    "retrieved_sources": [
+      "PG-SCOPE",
+      "PG-SKEW",
+      "PG-TEST"
+    ],
+    "released_claims": [],
+    "blocked_claims": [],
+    "answerable": false,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 657.0097600015288,
+    "usage": {
+      "input_tokens": 2716,
+      "output_tokens": 17,
+      "total_tokens": 2733
+    },
+    "status": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "question": "What was the accuracy of the clinical trial?",
+    "retrieved_sources": [
+      "PG-BASELINE",
+      "PG-QUALITY",
+      "PG-SCOPE"
+    ],
+    "released_claims": [],
+    "blocked_claims": [],
+    "answerable": false,
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 636.8274070009647,
+    "usage": {
+      "input_tokens": 1441,
+      "output_tokens": 17,
+      "total_tokens": 1458
+    },
+    "status": "INSUFFICIENT_EVIDENCE"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "patch_index": 350,
+    "host_score": 0.013967473411662976,
+    "container_score": 0.013967473411662976,
+    "absolute_difference": 0.0,
+    "decision": "ROUTINE_REVIEW",
+    "host_latency_ms": 151.2129249967984,
+    "container_latency_ms": 344.5447060003062,
+    "parity_passed": true
+  },
+  {
+    "patch_index": 9,
+    "host_score": 0.03934651637591436,
+    "container_score": 0.03934651637591436,
+    "absolute_difference": 0.0,
+    "decision": "UNCERTAIN_REVIEW",
+    "host_latency_ms": 100.12059500149917,
+    "container_latency_ms": 99.09891999996034,
+    "parity_passed": true
+  },
+  {
+    "patch_index": 26,
+    "host_score": 0.9038659935180913,
+    "container_score": 0.9038659935180913,
+    "absolute_difference": 0.0,
+    "decision": "HIGH_PRIORITY",
+    "host_latency_ms": 107.90070200164337,
+    "container_latency_ms": 91.15588800341357,
+    "parity_passed": true
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "scenario": "clean",
+    "samples": 200,
+    "auroc_unguarded": 0.9438596491228068,
+    "quality_rejected": 5,
+    "quality_rejection_rate": 0.025,
+    "missed_without_gate": 1,
+    "missed_with_gate": 1,
+    "positive_capture_without_gate": 0.9904761904761905,
+    "positive_capture_with_gate": 0.9904761904761905
+  },
+  {
+    "scenario": "blur",
+    "samples": 200,
+    "auroc_unguarded": 0.5851629072681704,
+    "quality_rejected": 200,
+    "quality_rejection_rate": 1.0,
+    "missed_without_gate": 6,
+    "missed_with_gate": 0,
+    "positive_capture_without_gate": 0.9428571428571428,
+    "positive_capture_with_gate": 1.0
+  },
+  {
+    "scenario": "bright",
+    "samples": 200,
+    "auroc_unguarded": 0.8933333333333333,
+    "quality_rejected": 48,
+    "quality_rejection_rate": 0.24,
+    "missed_without_gate": 3,
+    "missed_with_gate": 1,
+    "positive_capture_without_gate": 0.9714285714285714,
+    "positive_capture_with_gate": 0.9904761904761905
+  },
+  {
+    "scenario": "dark",
+    "samples": 200,
+    "auroc_unguarded": 0.9202005012531328,
+    "quality_rejected": 160,
+    "quality_rejection_rate": 0.8,
+    "missed_without_gate": 2,
+    "missed_with_gate": 0,
+    "positive_capture_without_gate": 0.9809523809523809,
+    "positive_capture_with_gate": 1.0
+  },
+  {
+    "scenario": "color_shift",
+    "samples": 200,
+    "auroc_unguarded": 0.907468671679198,
+    "quality_rejected": 8,
+    "quality_rejection_rate": 0.04,
+    "missed_without_gate": 3,
+    "missed_with_gate": 3,
+    "positive_capture_without_gate": 0.9714285714285714,
+    "positive_capture_with_gate": 0.9714285714285714
+  },
+  {
+    "scenario": "noise",
+    "samples": 200,
+    "auroc_unguarded": 0.7874686716791979,
+    "quality_rejected": 2,
+    "quality_rejection_rate": 0.01,
+    "missed_without_gate": 1,
+    "missed_with_gate": 1,
+    "positive_capture_without_gate": 0.9904761904761905,
+    "positive_capture_with_gate": 0.9904761904761905
+  },
+  {
+    "scenario": "blank",
+    "samples": 200,
+    "auroc_unguarded": 0.5,
+    "quality_rejected": 200,
+    "quality_rejection_rate": 1.0,
+    "missed_without_gate": 105,
+    "missed_with_gate": 0,
+    "positive_capture_without_gate": 0.0,
+    "positive_capture_with_gate": 1.0
+  }
+]

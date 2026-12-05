@@ -1,0 +1,27 @@
+{
+  "before_restart": {
+    "audit_events": 12,
+    "assessments": 6,
+    "system_errors": 0,
+    "decision_counts": {
+      "ROUTINE_REVIEW": 2,
+      "UNCERTAIN_REVIEW": 2,
+      "HIGH_PRIORITY": 2
+    },
+    "mean_assessment_latency_ms": 143.68798316718312,
+    "scope": "cumulative_local_audit"
+  },
+  "after_restart": {
+    "audit_events": 12,
+    "assessments": 6,
+    "system_errors": 0,
+    "decision_counts": {
+      "ROUTINE_REVIEW": 2,
+      "UNCERTAIN_REVIEW": 2,
+      "HIGH_PRIORITY": 2
+    },
+    "mean_assessment_latency_ms": 143.68798316718312,
+    "scope": "cumulative_local_audit"
+  },
+  "metrics_identical": true
+}

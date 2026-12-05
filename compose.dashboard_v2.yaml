@@ -1,0 +1,25 @@
+services:
+  dashboard_v2:
+    image: pathoguard:1.0.0
+    environment:
+      PATHOGUARD_BACKEND: api
+      PATHOGUARD_API_URL: http://api:8000
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - dashboard_v2/app.py
+      - --server.address=0.0.0.0
+      - --server.port=8504
+      - --server.maxUploadSize=2
+      - --server.headless=true
+    ports:
+      - "127.0.0.1:18504:8504"
+    volumes:
+      - ./data/pcam:/app/data/pcam:ro
+      - ./artifacts:/app/artifacts:ro
+      - audit_data:/app/artifacts/audit
+    depends_on:
+      api:
+        condition: service_healthy

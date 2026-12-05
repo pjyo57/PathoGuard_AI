@@ -1,0 +1,33 @@
+{
+  "policy_version": "pathoguard-triage-v1",
+  "selection_split": "validation_policy_subset",
+  "samples": 1000,
+  "temperature": 1.1874015300363236,
+  "costs": {
+    "false_negative": 100,
+    "false_positive": 5,
+    "detailed_review": 2
+  },
+  "constraints": {
+    "minimum_positive_capture": 0.95,
+    "minimum_high_priority_precision": 0.9
+  },
+  "selected_policy": {
+    "low_threshold": 0.02,
+    "high_threshold": 0.585,
+    "routine": 152.0,
+    "uncertain": 434.0,
+    "high_priority": 414.0,
+    "missed_positive": 2.0,
+    "false_high_priority": 21.0,
+    "true_high_priority": 393.0,
+    "positive_capture_rate": 0.9959919839679359,
+    "high_priority_precision": 0.9492753623188406,
+    "abstention_rate": 0.434,
+    "escalated_fraction": 0.848,
+    "total_cost": 1173.0,
+    "cost_per_patch": 1.173
+  },
+  "human_review_required": true,
+  "clinical_validation": false
+}

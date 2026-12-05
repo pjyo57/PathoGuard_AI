@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "replayed_claims": 8,
+    "recovered_claims": 8,
+    "recovery_rate": 1.0,
+    "additional_llm_calls": 0
+  },
+  "results": [
+    {
+      "question": "What was the baseline test accuracy?",
+      "original_claim": {
+        "source": "PG-BASELINE",
+        "field": "data.accuracy",
+        "value": 0.874
+      },
+      "normalized_claim": {
+        "source": "PG-BASELINE",
+        "field": "accuracy",
+        "value": 0.874
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "recovered": true
+    },
+    {
+      "question": "What are the selected low and high triage thresholds?",
+      "original_claim": {
+        "source": "PG-TRIAGE",
+        "field": "data.selected_policy.low_threshold",
+        "value": 0.02
+      },
+      "normalized_claim": {
+        "source": "PG-TRIAGE",
+        "field": "selected_policy.low_threshold",
+        "value": 0.02
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "recovered": true
+    },
+    {
+      "question": "What are the selected low and high triage thresholds?",
+      "original_claim": {
+        "source": "PG-TRIAGE",
+        "field": "data.selected_policy.high_threshold",
+        "value": 0.585
+      },
+      "normalized_claim": {
+        "source": "PG-TRIAGE",
+        "field": "selected_policy.high_threshold",
+        "value": 0.585
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "recovered": true
+    },
+    {
+      "question": "What temperature was fitted for calibration?",
+      "original_claim": {
+        "source": "PG-CALIBRATION",
+        "field": "data.temperature",
+        "value": 1.1874015300363236
+      },
+      "normalized_claim": {
+        "source": "PG-CALIBRATION",
+        "field": "temperature",
+        "value": 1.1874015300363236
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "recovered": true
+    },
+    {
+      "question": "What was the positive capture rate of PathoGuard triage on the test split?",
+      "original_claim": {
+        "source": "PG-TEST",
+        "field": "data.policies.3.positive_capture",
+        "value": 0.997
+      },
+      "normalized_claim": {
+        "source": "PG-TEST",
+        "field": "policies.3.positive_capture",
+        "value": 0.997
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "recovered": true
+    },
+    {
+      "question": "How many positive patches were assigned routine review under PathoGuard triage?",
+      "original_claim": {
+        "source": "PG-TEST",
+        "field": "data.policies[3].missed_positive",
+        "value": 3
+      },
+      "normalized_claim": {
+        "source": "PG-TEST",
+        "field": "policies.3.missed_positive",
+        "value": 3
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "recovered": true
+    },
+    {
+      "question": "What was the simulated cost reduction of PathoGuard triage?",
+      "original_claim": {
+        "source": "PG-TEST",
+        "field": "data.policies.3.cost_reduction_pct",
+        "value": 88.64930640058408
+      },
+      "normalized_claim": {
+        "source": "PG-TEST",
+        "field": "policies.3.cost_reduction_pct",
+        "value": 88.64930640058408
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "recovered": true
+    },
+    {
+      "question": "What fraction of triage decisions changed under incorrect normalization?",
+      "original_claim": {
+        "source": "PG-SKEW",
+        "field": "data.triage_flip_rate",
+        "value": 0.84
+      },
+      "normalized_claim": {
+        "source": "PG-SKEW",
+        "field": "triage_flip_rate",
+        "value": 0.84
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "recovered": true
+    }
+  ]
+}

@@ -31,3 +31,69 @@ mlartifacts/
 # IDE
 .vscode/
 .DS_Store
+
+.env
+.env.*
+!.env.example
+
+# Local NLI checkpoint
+supplied_model/nli/
+
+# Local PatchCamelyon datasets
+/data/pcam/
+/data/pcam_hf/
+/data/pcam_original_partial/
+
+# External upstream repository
+/supplied_model/upstream/
+
+# Local model weights
+*.safetensors
+*.onnx
+
+# Deployment and experiment outputs
+/.dvc/cache/
+/.dvc/tmp/
+/.mlflow/
+mlflow.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large datasets
+data/pcam/
+data/pcam_hf/
+data/pcam_original_partial/
+
+# Model checkpoints
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.h5
+*.parquet
+supplied_model/upstream/
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# Runtime files
+*.pid
+*.log
+artifacts/audit/
+.streamlit/secrets.toml
+
+# Local development
+.dvc/cache/
+.mlflow/
+mlflow.db

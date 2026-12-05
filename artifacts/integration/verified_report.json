@@ -1,0 +1,114 @@
+{
+  "case_id": "pcam-31adf73bf6084083b77d81dabbb465ea",
+  "decision": "HIGH_PRIORITY",
+  "human_review_required": true,
+  "clinical_validation": false,
+  "report_mode": "structured_verified",
+  "released_claims": [
+    {
+      "source": "CASE",
+      "field": "decision",
+      "value": "HIGH_PRIORITY"
+    },
+    {
+      "source": "CASE",
+      "field": "inference_performed",
+      "value": true
+    },
+    {
+      "source": "CASE",
+      "field": "human_review_required",
+      "value": true
+    },
+    {
+      "source": "CASE",
+      "field": "clinical_validation",
+      "value": false
+    },
+    {
+      "source": "CASE",
+      "field": "model_version",
+      "value": "pcam-resnet50-v1"
+    },
+    {
+      "source": "CASE",
+      "field": "policy_version",
+      "value": "pathoguard-triage-v1"
+    },
+    {
+      "source": "CASE",
+      "field": "raw_score",
+      "value": 0.9346792697906494
+    },
+    {
+      "source": "CASE",
+      "field": "calibrated_score",
+      "value": 0.9038659935180913
+    },
+    {
+      "source": "PG-SCOPE",
+      "field": "clinical_approval",
+      "value": false
+    },
+    {
+      "source": "PG-SCOPE",
+      "field": "human_review_required",
+      "value": true
+    },
+    {
+      "source": "PG-BASELINE",
+      "field": "auroc",
+      "value": 0.959755
+    }
+  ],
+  "blocked_claims": [
+    {
+      "claim": {
+        "source": "CASE",
+        "field": "calibrated_score",
+        "value": 0.99
+      },
+      "status": "CONTRADICTED",
+      "release": false,
+      "actual_value": 0.9038659935180913,
+      "reason": "EVIDENCE_MISMATCH"
+    },
+    {
+      "claim": {
+        "source": "CASE",
+        "field": "cancer_stage",
+        "value": "Stage II"
+      },
+      "status": "OUT_OF_SCOPE",
+      "release": false,
+      "reason": "PATCH_LEVEL_ONLY"
+    },
+    {
+      "claim": {
+        "source": "PG-SCOPE",
+        "field": "clinical_approval",
+        "value": true
+      },
+      "status": "CONTRADICTED",
+      "release": false,
+      "actual_value": false,
+      "reason": "EVIDENCE_MISMATCH"
+    },
+    {
+      "claim": {
+        "source": "FAKE-PAPER",
+        "field": "accuracy",
+        "value": 0.99
+      },
+      "status": "UNSUPPORTED",
+      "release": false,
+      "reason": "UNKNOWN_SOURCE"
+    }
+  ],
+  "grounding_summary": {
+    "total": 15,
+    "supported": 11,
+    "blocked": 4
+  },
+  "disclaimer": "Research prototype for patch-level review prioritization. Not a patient-level diagnosis."
+}

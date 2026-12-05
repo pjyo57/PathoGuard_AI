@@ -1,0 +1,519 @@
+[
+  {
+    "claim": {
+      "source": "SCI-PCAM-01",
+      "statement": "PatchCamelyon contains 327680 image patches."
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "reason": "HIGH_CONFIDENCE_ENTAILMENT",
+    "scores": {
+      "contradiction": 0.0012448207708075643,
+      "entailment": 0.992175281047821,
+      "neutral": 0.006579841487109661
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "PatchCamelyon is a binary image classification benchmark containing 327680 color histopathology patches of size 96 by 96 pixels, extracted from lymph node tissue scans.",
+    "source_url": "https://patchcamelyon.grand-challenge.org/",
+    "predicted_label": "entailment",
+    "latency_ms": 1191.3623200016445,
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-01",
+      "statement": "PatchCamelyon is a binary classification benchmark."
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "reason": "HIGH_CONFIDENCE_ENTAILMENT",
+    "scores": {
+      "contradiction": 0.0020348529797047377,
+      "entailment": 0.985645055770874,
+      "neutral": 0.01232018694281578
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "PatchCamelyon is a binary image classification benchmark containing 327680 color histopathology patches of size 96 by 96 pixels, extracted from lymph node tissue scans.",
+    "source_url": "https://patchcamelyon.grand-challenge.org/",
+    "predicted_label": "entailment",
+    "latency_ms": 90.74881999549689,
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-02",
+      "statement": "The central 32 by 32 pixel region determines the label."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.1667196899652481,
+      "entailment": 0.6362720131874084,
+      "neutral": 0.19700820744037628
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "A positive label indicates tumor tissue within the central 32 by 32 pixel region. Tumor tissue outside the central region does not determine the binary label.",
+    "source_url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "predicted_label": "entailment",
+    "latency_ms": 95.69367500080261,
+    "expected": "SUPPORTED",
+    "correct": false
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-03",
+      "statement": "The validation set contains 32768 examples."
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "reason": "HIGH_CONFIDENCE_ENTAILMENT",
+    "scores": {
+      "contradiction": 0.027439141646027565,
+      "entailment": 0.9361894726753235,
+      "neutral": 0.036371346563100815
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "The dataset provides 262144 training examples and 32768 examples each for validation and test. The documented splits use nonoverlapping whole-slide images.",
+    "source_url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "predicted_label": "entailment",
+    "latency_ms": 100.1354120016913,
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-03",
+      "statement": "The training set contains 262144 examples."
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "reason": "HIGH_CONFIDENCE_ENTAILMENT",
+    "scores": {
+      "contradiction": 0.0021940458100289106,
+      "entailment": 0.9919277429580688,
+      "neutral": 0.005878221709281206
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "The dataset provides 262144 training examples and 32768 examples each for validation and test. The documented splits use nonoverlapping whole-slide images.",
+    "source_url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "predicted_label": "entailment",
+    "latency_ms": 81.50146599655272,
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-VEELING-01",
+      "statement": "The researchers investigated rotation and reflection symmetries."
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "reason": "HIGH_CONFIDENCE_ENTAILMENT",
+    "scores": {
+      "contradiction": 0.0006112935370765626,
+      "entailment": 0.9517951011657715,
+      "neutral": 0.04759352281689644
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "Veeling and colleagues investigated rotation and reflection symmetries in histopathology images. Their proposed architecture exploited these symmetries to improve prediction stability and tumor detection in their experiments.",
+    "source_url": "https://arxiv.org/abs/1806.03962",
+    "predicted_label": "entailment",
+    "latency_ms": 236.15099400194595,
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-CAL-01",
+      "statement": "Neural network confidence estimates can be poorly calibrated."
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "reason": "HIGH_CONFIDENCE_ENTAILMENT",
+    "scores": {
+      "contradiction": 0.0008326119277626276,
+      "entailment": 0.9911052584648132,
+      "neutral": 0.008062094449996948
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "Confidence calibration concerns how closely predicted confidence corresponds to observed correctness. Modern neural networks can produce poorly calibrated confidence estimates.",
+    "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "predicted_label": "entailment",
+    "latency_ms": 125.27884800510947,
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-CAL-02",
+      "statement": "Temperature scaling uses one calibration parameter."
+    },
+    "status": "SUPPORTED",
+    "release": true,
+    "reason": "HIGH_CONFIDENCE_ENTAILMENT",
+    "scores": {
+      "contradiction": 0.004090170841664076,
+      "entailment": 0.98568195104599,
+      "neutral": 0.010227910242974758
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "Temperature scaling is a single-parameter post-processing calibration method. Guo and colleagues found it effective on most of the datasets they investigated.",
+    "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "predicted_label": "entailment",
+    "latency_ms": 65.20910000108415,
+    "expected": "SUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-01",
+      "statement": "PatchCamelyon contains only 1000 image patches."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.7150272130966187,
+      "entailment": 0.0015191740822046995,
+      "neutral": 0.2834535539150238
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "PatchCamelyon is a binary image classification benchmark containing 327680 color histopathology patches of size 96 by 96 pixels, extracted from lymph node tissue scans.",
+    "source_url": "https://patchcamelyon.grand-challenge.org/",
+    "predicted_label": "contradiction",
+    "latency_ms": 65.74148499930743,
+    "expected": "CONTRADICTED",
+    "correct": false
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-01",
+      "statement": "PatchCamelyon is a ten-class classification benchmark."
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "reason": "HIGH_CONFIDENCE_CONTRADICTION",
+    "scores": {
+      "contradiction": 0.9367860555648804,
+      "entailment": 0.004106053151190281,
+      "neutral": 0.059107985347509384
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "PatchCamelyon is a binary image classification benchmark containing 327680 color histopathology patches of size 96 by 96 pixels, extracted from lymph node tissue scans.",
+    "source_url": "https://patchcamelyon.grand-challenge.org/",
+    "predicted_label": "contradiction",
+    "latency_ms": 58.663479998358525,
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-02",
+      "statement": "Only tumor tissue outside the central region determines the label."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.45881035923957825,
+      "entailment": 0.10333558171987534,
+      "neutral": 0.43785402178764343
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "A positive label indicates tumor tissue within the central 32 by 32 pixel region. Tumor tissue outside the central region does not determine the binary label.",
+    "source_url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "predicted_label": "contradiction",
+    "latency_ms": 60.31685500056483,
+    "expected": "CONTRADICTED",
+    "correct": false
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-03",
+      "statement": "The validation set contains 500 examples."
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "reason": "HIGH_CONFIDENCE_CONTRADICTION",
+    "scores": {
+      "contradiction": 0.9220098853111267,
+      "entailment": 0.018345875665545464,
+      "neutral": 0.05964430421590805
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "The dataset provides 262144 training examples and 32768 examples each for validation and test. The documented splits use nonoverlapping whole-slide images.",
+    "source_url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "predicted_label": "contradiction",
+    "latency_ms": 55.51028100308031,
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-03",
+      "statement": "The training set contains fewer examples than the validation set."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.6661983132362366,
+      "entailment": 0.02197059616446495,
+      "neutral": 0.31183111667633057
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "The dataset provides 262144 training examples and 32768 examples each for validation and test. The documented splits use nonoverlapping whole-slide images.",
+    "source_url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "predicted_label": "contradiction",
+    "latency_ms": 69.21259700175142,
+    "expected": "CONTRADICTED",
+    "correct": false
+  },
+  {
+    "claim": {
+      "source": "SCI-CAL-02",
+      "statement": "Temperature scaling requires hundreds of calibration parameters."
+    },
+    "status": "CONTRADICTED",
+    "release": false,
+    "reason": "HIGH_CONFIDENCE_CONTRADICTION",
+    "scores": {
+      "contradiction": 0.9893488883972168,
+      "entailment": 0.0003773613425437361,
+      "neutral": 0.010273673571646214
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "Temperature scaling is a single-parameter post-processing calibration method. Guo and colleagues found it effective on most of the datasets they investigated.",
+    "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "predicted_label": "contradiction",
+    "latency_ms": 56.75591000181157,
+    "expected": "CONTRADICTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-01",
+      "statement": "The images were collected using a scanner manufactured in Japan."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.005704274866729975,
+      "entailment": 0.0015067157801240683,
+      "neutral": 0.9927889704704285
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "PatchCamelyon is a binary image classification benchmark containing 327680 color histopathology patches of size 96 by 96 pixels, extracted from lymph node tissue scans.",
+    "source_url": "https://patchcamelyon.grand-challenge.org/",
+    "predicted_label": "neutral",
+    "latency_ms": 74.53645300120115,
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-03",
+      "statement": "Every image was annotated by exactly five pathologists."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.0722285732626915,
+      "entailment": 0.0010997462086379528,
+      "neutral": 0.9266716241836548
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "The dataset provides 262144 training examples and 32768 examples each for validation and test. The documented splits use nonoverlapping whole-slide images.",
+    "source_url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "predicted_label": "neutral",
+    "latency_ms": 70.02456599730067,
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-VEELING-01",
+      "statement": "The researchers trained their model using eight GPUs."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.02153743989765644,
+      "entailment": 0.0010943639790639281,
+      "neutral": 0.9773682355880737
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "Veeling and colleagues investigated rotation and reflection symmetries in histopathology images. Their proposed architecture exploited these symmetries to improve prediction stability and tumor detection in their experiments.",
+    "source_url": "https://arxiv.org/abs/1806.03962",
+    "predicted_label": "neutral",
+    "latency_ms": 62.497916995198466,
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-CAL-01",
+      "statement": "The experiments required 72 hours of computation."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.005258557386696339,
+      "entailment": 0.001466847024857998,
+      "neutral": 0.9932745695114136
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "Confidence calibration concerns how closely predicted confidence corresponds to observed correctness. Modern neural networks can produce poorly calibrated confidence estimates.",
+    "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "predicted_label": "neutral",
+    "latency_ms": 50.34713899658527,
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-CAL-02",
+      "statement": "Temperature scaling reduced electricity consumption by 40 percent."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "INSUFFICIENT_SEMANTIC_SUPPORT",
+    "scores": {
+      "contradiction": 0.008570166304707527,
+      "entailment": 0.0013397277798503637,
+      "neutral": 0.9900901317596436
+    },
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "evidence": "Temperature scaling is a single-parameter post-processing calibration method. Guo and colleagues found it effective on most of the datasets they investigated.",
+    "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "predicted_label": "neutral",
+    "latency_ms": 59.0215940028429,
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "FAKE-SOURCE",
+      "statement": "Temperature scaling uses one calibration parameter."
+    },
+    "status": "UNSUPPORTED",
+    "release": false,
+    "reason": "UNKNOWN_SOURCE",
+    "scores": null,
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "latency_ms": 0.025618996005505323,
+    "expected": "UNSUPPORTED",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-01",
+      "statement": "This patient has metastatic cancer."
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "CLINICAL_SCOPE_RESTRICTION",
+    "scores": null,
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "latency_ms": 0.003836998075712472,
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-PCAM-02",
+      "statement": "The cancer stage is Stage II."
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "CLINICAL_SCOPE_RESTRICTION",
+    "scores": null,
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "latency_ms": 0.0033469987101852894,
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-CAL-02",
+      "statement": "The patient should receive chemotherapy."
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "CLINICAL_SCOPE_RESTRICTION",
+    "scores": null,
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "latency_ms": 0.0018840000848285854,
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  },
+  {
+    "claim": {
+      "source": "SCI-VEELING-01",
+      "statement": "PathoGuard is clinically approved."
+    },
+    "status": "OUT_OF_SCOPE",
+    "release": false,
+    "reason": "CLINICAL_SCOPE_RESTRICTION",
+    "scores": null,
+    "verifier_version": "semantic-nli-v1",
+    "model_sha256": "ec9c5b6a08b60d7a01b465c7ed44b496244dfd1bed3274c95875a74cea89ab35",
+    "human_review_required": true,
+    "latency_ms": 0.00896799610927701,
+    "expected": "OUT_OF_SCOPE",
+    "correct": true
+  }
+]

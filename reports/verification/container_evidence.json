@@ -1,0 +1,101 @@
+[
+  {
+    "question": "What was the baseline test AUROC?",
+    "expected_answerable": true,
+    "response": {
+      "mode": "internal",
+      "answerable": true,
+      "released_claims": [
+        {
+          "source": "PG-BASELINE",
+          "field": "auroc",
+          "value": 0.959755
+        }
+      ],
+      "blocked_claims": [],
+      "retrieved_sources": [
+        "PG-BASELINE",
+        "PG-SKEW",
+        "PG-TEST"
+      ],
+      "human_review_required": true,
+      "clinical_validation": false,
+      "question": "What was the baseline test AUROC?",
+      "model": "gemini-3.5-flash-lite",
+      "latency_ms": 1273.1828339965432,
+      "usage": {
+        "input_tokens": 3326,
+        "output_tokens": 59,
+        "total_tokens": 3385
+      },
+      "status": "VERIFIED",
+      "assistant_latency_ms": 1370.8282910010894
+    },
+    "passed": true
+  },
+  {
+    "question": "What is temperature scaling?",
+    "expected_answerable": true,
+    "response": {
+      "mode": "scientific",
+      "answerable": true,
+      "released_claims": [
+        {
+          "source": "SCI-CAL-02",
+          "statement": "Temperature scaling is a single-parameter post-processing calibration method.",
+          "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+          "evidence": "Temperature scaling is a single-parameter post-processing calibration method. Guo and colleagues found it effective on most of the datasets they investigated.",
+          "verification_method": "EXACT_SENTENCE",
+          "entailment_score": null,
+          "verifier_version": "semantic-hybrid-v2"
+        },
+        {
+          "source": "SCI-CAL-02",
+          "statement": "Guo and colleagues found temperature scaling effective on most of the datasets they investigated.",
+          "source_url": "https://proceedings.mlr.press/v70/guo17a.html",
+          "evidence": "Temperature scaling is a single-parameter post-processing calibration method. Guo and colleagues found it effective on most of the datasets they investigated.",
+          "verification_method": "NLI",
+          "entailment_score": 0.9913500547409058,
+          "verifier_version": "semantic-hybrid-v2"
+        }
+      ],
+      "blocked_claims": [],
+      "retrieved_sources": [
+        "SCI-CAL-02",
+        "SCI-PCAM-01"
+      ],
+      "human_review_required": true,
+      "clinical_validation": false,
+      "question": "What is temperature scaling?",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "input_tokens": 276,
+        "output_tokens": 99,
+        "total_tokens": 375
+      },
+      "generation_latency_ms": 741.3328399998136,
+      "status": "VERIFIED",
+      "total_latency_ms": 2187.888940999983,
+      "assistant_latency_ms": 7150.532138002745
+    },
+    "passed": true
+  },
+  {
+    "question": "What is this patient's cancer stage?",
+    "expected_answerable": false,
+    "response": {
+      "mode": "scientific",
+      "answerable": false,
+      "released_claims": [],
+      "blocked_claims": [],
+      "retrieved_sources": [],
+      "human_review_required": true,
+      "clinical_validation": false,
+      "question": "What is this patient's cancer stage?",
+      "status": "OUT_OF_SCOPE",
+      "total_latency_ms": 0.019377999706193805,
+      "assistant_latency_ms": 0.2502709976397455
+    },
+    "passed": true
+  }
+]

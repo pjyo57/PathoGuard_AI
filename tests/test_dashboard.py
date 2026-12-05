@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
     path = tmp_path / "events.jsonl"
     monkeypatch.setattr(audit, "AUDIT_PATH", path)
-    app = AppTest.from_file(str(ROOT / "dashboard" / "app.py"), default_timeout=30)
+    app = AppTest.from_file(str(ROOT / "dashboard" / "legacy_app.py"), default_timeout=30)
     app.run()
     assert not app.exception
 
@@ -69,7 +69,7 @@ def test_dashboard_synthetic_workflow(tmp_path, monkeypatch):
     assert not any(box.value == "Human review pending" for box in app.info)
     assert app.get("download_button")[0].proto.url
 
-    restarted = AppTest.from_file(str(ROOT / "dashboard" / "app.py"), default_timeout=30).run()
+    restarted = AppTest.from_file(str(ROOT / "dashboard" / "legacy_app.py"), default_timeout=30).run()
     assert not restarted.exception
     assert any(metric.label == "Recorded events" and metric.value == str(len(events))
                for metric in restarted.metric)

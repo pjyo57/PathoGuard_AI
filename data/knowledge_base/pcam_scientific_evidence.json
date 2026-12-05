@@ -1,0 +1,82 @@
+[
+  {
+    "id": "SCI-PCAM-01",
+    "source_id": "PCAM-DATASET",
+    "title": "PatchCamelyon benchmark",
+    "url": "https://patchcamelyon.grand-challenge.org/",
+    "topic": "dataset",
+    "source_type": "scientific",
+    "text": "PatchCamelyon is a binary image classification benchmark containing 327680 color histopathology patches of size 96 by 96 pixels, extracted from lymph node tissue scans.",
+    "content_type": "paraphrased_summary"
+  },
+  {
+    "id": "SCI-PCAM-02",
+    "source_id": "PCAM-LABELS",
+    "title": "PatchCamelyon labeling protocol",
+    "url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "topic": "dataset",
+    "source_type": "scientific",
+    "text": "A positive label indicates tumor tissue within the central 32 by 32 pixel region. Tumor tissue outside the central region does not determine the binary label.",
+    "content_type": "paraphrased_summary"
+  },
+  {
+    "id": "SCI-PCAM-03",
+    "source_id": "PCAM-LABELS",
+    "title": "PatchCamelyon dataset splits",
+    "url": "https://huggingface.co/datasets/1aurent/PatchCamelyon",
+    "topic": "dataset",
+    "source_type": "scientific",
+    "text": "The dataset provides 262144 training examples and 32768 examples each for validation and test. The documented splits use nonoverlapping whole-slide images.",
+    "content_type": "paraphrased_summary"
+  },
+  {
+    "id": "SCI-VEELING-01",
+    "source_id": "VEELING-2018",
+    "title": "Rotation Equivariant CNNs for Digital Pathology",
+    "url": "https://arxiv.org/abs/1806.03962",
+    "topic": "histopathology",
+    "source_type": "scientific",
+    "text": "Veeling and colleagues investigated rotation and reflection symmetries in histopathology images. Their proposed architecture exploited these symmetries to improve prediction stability and tumor detection in their experiments.",
+    "content_type": "paraphrased_summary"
+  },
+  {
+    "id": "SCI-VEELING-02",
+    "source_id": "VEELING-2018",
+    "title": "Rotation Equivariant CNNs for Digital Pathology",
+    "url": "https://arxiv.org/abs/1806.03962",
+    "topic": "histopathology",
+    "source_type": "scientific",
+    "text": "The authors introduced a derived histopathology dataset and benchmark to facilitate comparison of machine learning models.",
+    "content_type": "paraphrased_summary"
+  },
+  {
+    "id": "SCI-CAL-01",
+    "source_id": "GUO-2017",
+    "title": "On Calibration of Modern Neural Networks",
+    "url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "topic": "calibration",
+    "source_type": "scientific",
+    "text": "Confidence calibration concerns how closely predicted confidence corresponds to observed correctness. Modern neural networks can produce poorly calibrated confidence estimates.",
+    "content_type": "paraphrased_summary"
+  },
+  {
+    "id": "SCI-CAL-02",
+    "source_id": "GUO-2017",
+    "title": "On Calibration of Modern Neural Networks",
+    "url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "topic": "calibration",
+    "source_type": "scientific",
+    "text": "Temperature scaling is a single-parameter post-processing calibration method. Guo and colleagues found it effective on most of the datasets they investigated.",
+    "content_type": "paraphrased_summary"
+  },
+  {
+    "id": "SCI-CAL-03",
+    "source_id": "GUO-2017",
+    "title": "On Calibration of Modern Neural Networks",
+    "url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "topic": "calibration",
+    "source_type": "scientific",
+    "text": "The study identified network depth, width, weight decay and batch normalization as factors influencing confidence calibration.",
+    "content_type": "paraphrased_summary"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "model": "resnet50",
+  "split": "valid",
+  "samples": 100,
+  "seed": 42,
+  "threshold": 0.5,
+  "accuracy": 0.88,
+  "auroc": 0.9648,
+  "precision": 0.9130434782608695,
+  "sensitivity": 0.84,
+  "specificity": 0.92,
+  "f1": 0.875,
+  "brier_score": 0.0843457834635986,
+  "log_loss": 0.2672270660640277,
+  "true_negatives": 46,
+  "false_positives": 4,
+  "false_negatives": 8,
+  "true_positives": 42,
+  "elapsed_seconds": 9.064656664999347,
+  "images_per_second": 11.031857432187389,
+  "prediction_fingerprint": "47976ebe0d48ab07cc6a5534b39f044b97bdd467893e65b18e480c7306737cff"
+}

@@ -1,0 +1,91 @@
+ Image pathoguard:1.0.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 562B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.94kB 0.1s done
+#2 DONE 0.2s
+
+#3 [internal] load metadata for docker.io/library/python:3.10-slim-bookworm
+#3 DONE 1.9s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 471B 0.1s done
+#4 DONE 0.1s
+
+#5 [ 1/18] FROM docker.io/library/python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370
+#5 resolve docker.io/library/python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 21.83kB 0.8s done
+#6 DONE 0.8s
+
+#7 [ 6/18] COPY requirements-serving.txt .
+#7 CACHED
+
+#8 [10/18] COPY dashboard/ dashboard/
+#8 CACHED
+
+#9 [12/18] COPY data/knowledge_base/ data/knowledge_base/
+#9 CACHED
+
+#10 [ 7/18] RUN python -m pip install     -r requirements-serving.txt     && python -m pip check
+#10 CACHED
+
+#11 [ 5/18] RUN python -m pip install     --no-deps --index-url https://download.pytorch.org/whl/cpu     torch==2.8.0+cpu     torchvision==0.23.0+cpu
+#11 CACHED
+
+#12 [11/18] COPY configs/ configs/
+#12 CACHED
+
+#13 [ 2/18] WORKDIR /app
+#13 CACHED
+
+#14 [ 3/18] RUN apt-get update     && apt-get install -y --no-install-recommends         libgomp1     && rm -rf /var/lib/apt/lists/*
+#14 CACHED
+
+#15 [ 9/18] COPY service/ service/
+#15 CACHED
+
+#16 [ 8/18] COPY src/ src/
+#16 CACHED
+
+#17 [ 4/18] RUN python -m pip install --upgrade pip setuptools wheel
+#17 CACHED
+
+#18 [13/18] COPY tests/ tests/
+#18 CACHED
+
+#19 [14/18] COPY scripts/ scripts/
+#19 DONE 0.1s
+
+#20 [15/18] COPY reports/retrieval_metrics.json reports/
+#20 DONE 0.1s
+
+#21 [16/18] COPY reports/retrieval_metrics_expanded.json reports/
+#21 DONE 0.1s
+
+#22 [17/18] RUN mkdir -p     supplied_model     data/pcam     artifacts/audit     reports/verification
+#22 DONE 0.7s
+
+#23 [18/18] RUN useradd --create-home --uid 10001 pathoguard     && chown -R pathoguard:pathoguard /app
+#23 DONE 0.7s
+
+#24 exporting to image
+#24 exporting layers
+#24 exporting layers 0.3s done
+#24 exporting manifest sha256:a04fe44a9a58160943ac071c68fe773f91e3a6c4eec528b74b9584449433cb8b 0.0s done
+#24 exporting config sha256:35504b538fd2bfa948c96b6c42ac2973087bb4970c97b6678afa0df7e5712b74 0.0s done
+#24 exporting attestation manifest sha256:88dbcb844b1d0727b337bfdde3cdfe6eff46885a405ad7549f0b6048e74a9e90 0.0s done
+#24 exporting manifest list sha256:b4954f1e5b5d40979b78e05e09e110e8ad93fb6bab7b318a6eeb2714329d1d65 0.0s done
+#24 naming to docker.io/library/pathoguard:1.0.0
+#24 naming to docker.io/library/pathoguard:1.0.0 done
+#24 unpacking to docker.io/library/pathoguard:1.0.0
+#24 unpacking to docker.io/library/pathoguard:1.0.0 0.2s done
+#24 DONE 0.8s
+
+#25 resolving provenance for metadata file
+#25 DONE 0.0s
+ Image pathoguard:1.0.0 Built 

@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "bm25": {
+      "samples": 8,
+      "hit_at_1": 0.375,
+      "hit_at_3": 0.625,
+      "mrr_at_3": 0.45833333333333337
+    },
+    "tfidf": {
+      "samples": 8,
+      "hit_at_1": 0.375,
+      "hit_at_3": 0.75,
+      "mrr_at_3": 0.5208333333333334
+    },
+    "hybrid": {
+      "samples": 8,
+      "hit_at_1": 0.375,
+      "hit_at_3": 0.625,
+      "mrr_at_3": 0.4791666666666667
+    }
+  },
+  "enriched": {
+    "bm25": {
+      "samples": 8,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    "tfidf": {
+      "samples": 8,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    "hybrid": {
+      "samples": 8,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0
+    }
+  }
+}

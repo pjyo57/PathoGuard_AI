@@ -1,0 +1,163 @@
+[
+  {
+    "case_id": "pcam-b86e94833aec420d9c44147e52046714",
+    "dataset": "PatchCamelyon",
+    "model_version": "pcam-resnet50-v1",
+    "model_sha256": "6b90cf0c0e1ed08f50f2ca5493c094b27646d02fc09c9d8046167025362a0186",
+    "policy_version": "pathoguard-triage-v1",
+    "human_review_required": true,
+    "review_status": "PENDING",
+    "clinical_validation": false,
+    "raw_score": 0.0063387262634932995,
+    "calibrated_score": 0.013967473411662976,
+    "quality": {
+      "passed": true,
+      "reasons": [],
+      "metrics": {
+        "sharpness": 27265.730152224318,
+        "contrast": 68.79195469115363,
+        "brightness": 100.65407986111111,
+        "tissue_fraction": 0.9245876736111112
+      },
+      "quality_policy_version": "quality-gate-v1"
+    },
+    "inference_performed": true,
+    "reasons": [
+      "CALIBRATED_TRIAGE_POLICY"
+    ],
+    "disclaimer": "Research prototype. Patch-level assessment, not clinical diagnosis.",
+    "image_sha256": "24d2921c3cc419012222cea6a65fd511f5d71832806041a6da69006a977faaee",
+    "decision": "ROUTINE_REVIEW",
+    "latency_ms": 175.90905299948645,
+    "dataset_index": 350,
+    "reference_label": 0,
+    "expected_category": "routine"
+  },
+  {
+    "case_id": "pcam-f6b6c330a5134ee88431dc08d8cd8f63",
+    "dataset": "PatchCamelyon",
+    "model_version": "pcam-resnet50-v1",
+    "model_sha256": "6b90cf0c0e1ed08f50f2ca5493c094b27646d02fc09c9d8046167025362a0186",
+    "policy_version": "pathoguard-triage-v1",
+    "human_review_required": true,
+    "review_status": "PENDING",
+    "clinical_validation": false,
+    "raw_score": 0.022010203450918198,
+    "calibrated_score": 0.03934651637591436,
+    "quality": {
+      "passed": true,
+      "reasons": [],
+      "metrics": {
+        "sharpness": 16878.18489578624,
+        "contrast": 52.81475027622463,
+        "brightness": 87.10069444444444,
+        "tissue_fraction": 0.9835069444444444
+      },
+      "quality_policy_version": "quality-gate-v1"
+    },
+    "inference_performed": true,
+    "reasons": [
+      "CALIBRATED_TRIAGE_POLICY"
+    ],
+    "disclaimer": "Research prototype. Patch-level assessment, not clinical diagnosis.",
+    "image_sha256": "d0f857218b6f25b47fe68b3093127b963db712589b7cdd69f024d40b3e3d2c25",
+    "decision": "UNCERTAIN_REVIEW",
+    "latency_ms": 80.388819998916,
+    "dataset_index": 9,
+    "reference_label": 0,
+    "expected_category": "uncertain"
+  },
+  {
+    "case_id": "pcam-31adf73bf6084083b77d81dabbb465ea",
+    "dataset": "PatchCamelyon",
+    "model_version": "pcam-resnet50-v1",
+    "model_sha256": "6b90cf0c0e1ed08f50f2ca5493c094b27646d02fc09c9d8046167025362a0186",
+    "policy_version": "pathoguard-triage-v1",
+    "human_review_required": true,
+    "review_status": "PENDING",
+    "clinical_validation": false,
+    "raw_score": 0.9346792697906494,
+    "calibrated_score": 0.9038659935180913,
+    "quality": {
+      "passed": true,
+      "reasons": [],
+      "metrics": {
+        "sharpness": 5846.532219733721,
+        "contrast": 47.92966895221649,
+        "brightness": 136.94032118055554,
+        "tissue_fraction": 0.9603949652777778
+      },
+      "quality_policy_version": "quality-gate-v1"
+    },
+    "inference_performed": true,
+    "reasons": [
+      "CALIBRATED_TRIAGE_POLICY"
+    ],
+    "disclaimer": "Research prototype. Patch-level assessment, not clinical diagnosis.",
+    "image_sha256": "84bfed18d2e1808c10e27547a365067c7721b47a26c1babef8e2d091af8f09f8",
+    "decision": "HIGH_PRIORITY",
+    "latency_ms": 83.92648699737038,
+    "dataset_index": 26,
+    "reference_label": 1,
+    "expected_category": "high_priority"
+  },
+  {
+    "case_id": "pcam-7f93dc4181e54fbabc3b45cbc98d7d74",
+    "dataset": "PatchCamelyon",
+    "model_version": "pcam-resnet50-v1",
+    "model_sha256": "6b90cf0c0e1ed08f50f2ca5493c094b27646d02fc09c9d8046167025362a0186",
+    "policy_version": "pathoguard-triage-v1",
+    "human_review_required": true,
+    "review_status": "PENDING",
+    "clinical_validation": false,
+    "raw_score": null,
+    "calibrated_score": null,
+    "quality": {
+      "passed": false,
+      "reasons": [
+        "LOW_SHARPNESS",
+        "LOW_CONTRAST",
+        "OVEREXPOSED",
+        "LOW_TISSUE_CONTENT"
+      ],
+      "metrics": {
+        "sharpness": 0.0,
+        "contrast": 0.0,
+        "brightness": 255.0,
+        "tissue_fraction": 0.0
+      },
+      "quality_policy_version": "quality-gate-v1"
+    },
+    "inference_performed": false,
+    "reasons": [
+      "LOW_SHARPNESS",
+      "LOW_CONTRAST",
+      "OVEREXPOSED",
+      "LOW_TISSUE_CONTENT"
+    ],
+    "disclaimer": "Research prototype. Patch-level assessment, not clinical diagnosis.",
+    "image_sha256": "f3ac971cf0d3cf59cb1e194ab3acd9ea1278894dbd47d517f162fab6acd6cfc9",
+    "decision": "QUALITY_REVIEW",
+    "latency_ms": 0.33660799817880616
+  },
+  {
+    "case_id": "pcam-e4fb1d4ed430472a87dcba98120af737",
+    "dataset": "PatchCamelyon",
+    "model_version": "pcam-resnet50-v1",
+    "model_sha256": "6b90cf0c0e1ed08f50f2ca5493c094b27646d02fc09c9d8046167025362a0186",
+    "policy_version": "pathoguard-triage-v1",
+    "human_review_required": true,
+    "review_status": "PENDING",
+    "clinical_validation": false,
+    "raw_score": null,
+    "calibrated_score": null,
+    "quality": null,
+    "inference_performed": false,
+    "reasons": [
+      "INVALID_IMAGE_CONTRACT"
+    ],
+    "disclaimer": "Research prototype. Patch-level assessment, not clinical diagnosis.",
+    "decision": "INVALID_INPUT",
+    "latency_ms": 0.05338299888535403
+  }
+]

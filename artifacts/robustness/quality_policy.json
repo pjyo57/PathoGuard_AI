@@ -1,0 +1,14 @@
+{
+  "version": "quality-gate-v1",
+  "reference_split": "validation",
+  "samples": 1000,
+  "seed": 42,
+  "thresholds": {
+    "min_sharpness": 570.8529227754806,
+    "min_contrast": 15.915146307715878,
+    "min_brightness": 77.30108235677083,
+    "max_brightness": 238.60392035590277,
+    "min_tissue": 0.07795681423611112
+  },
+  "clinical_validation": false
+}

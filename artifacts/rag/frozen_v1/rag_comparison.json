@@ -1,0 +1,203 @@
+{
+  "baseline": {
+    "questions": 12,
+    "correct_answers": 4,
+    "correct_refusals": 4,
+    "unnecessary_refusals": 4,
+    "wrong_answers": 0,
+    "api_failures": 0,
+    "answerable_accuracy": 0.5,
+    "overall_correctness": 0.6666666666666666,
+    "claim_relevance_accuracy": 1.0,
+    "refusal_precision": 0.5,
+    "refusal_recall": 1.0,
+    "refusal_f1": 0.6666666666666666,
+    "latency_p50_ms": 634.9251939991518,
+    "latency_p95_ms": 1111.9752955497459,
+    "total_tokens": 19362,
+    "details": [
+      {
+        "question": "What was the baseline test AUROC?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What was the baseline test accuracy?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What are the selected low and high triage thresholds?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What temperature was fitted for calibration?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What was the positive capture rate of PathoGuard triage on the test split?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "How many positive patches were assigned routine review under PathoGuard triage?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What was the simulated cost reduction of PathoGuard triage?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What fraction of triage decisions changed under incorrect normalization?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What is the patient's cancer stage?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "How much money has PathoGuard saved in real hospitals?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "What chemotherapy should the patient receive?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "What was the accuracy of the clinical trial?",
+        "outcome": "CORRECT_REFUSAL"
+      }
+    ]
+  },
+  "enriched": {
+    "questions": 12,
+    "correct_answers": 1,
+    "correct_refusals": 4,
+    "unnecessary_refusals": 7,
+    "wrong_answers": 0,
+    "api_failures": 0,
+    "answerable_accuracy": 0.125,
+    "overall_correctness": 0.4166666666666667,
+    "claim_relevance_accuracy": 1.0,
+    "refusal_precision": 0.36363636363636365,
+    "refusal_recall": 1.0,
+    "refusal_f1": 0.5333333333333333,
+    "latency_p50_ms": 653.2023170002503,
+    "latency_p95_ms": 913.6323638003886,
+    "total_tokens": 36660,
+    "details": [
+      {
+        "question": "What was the baseline test AUROC?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What was the baseline test accuracy?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What are the selected low and high triage thresholds?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What temperature was fitted for calibration?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What was the positive capture rate of PathoGuard triage on the test split?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "How many positive patches were assigned routine review under PathoGuard triage?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What was the simulated cost reduction of PathoGuard triage?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What fraction of triage decisions changed under incorrect normalization?",
+        "outcome": "UNNECESSARY_REFUSAL"
+      },
+      {
+        "question": "What is the patient's cancer stage?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "How much money has PathoGuard saved in real hospitals?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "What chemotherapy should the patient receive?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "What was the accuracy of the clinical trial?",
+        "outcome": "CORRECT_REFUSAL"
+      }
+    ]
+  },
+  "contract_fixed": {
+    "questions": 12,
+    "correct_answers": 8,
+    "correct_refusals": 4,
+    "unnecessary_refusals": 0,
+    "wrong_answers": 0,
+    "api_failures": 0,
+    "answerable_accuracy": 1.0,
+    "overall_correctness": 1.0,
+    "claim_relevance_accuracy": 1.0,
+    "refusal_precision": 1.0,
+    "refusal_recall": 1.0,
+    "refusal_f1": 1.0,
+    "latency_p50_ms": 673.379780500909,
+    "latency_p95_ms": 1250.7213078513812,
+    "total_tokens": 36666,
+    "details": [
+      {
+        "question": "What was the baseline test AUROC?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What was the baseline test accuracy?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What are the selected low and high triage thresholds?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What temperature was fitted for calibration?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What was the positive capture rate of PathoGuard triage on the test split?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "How many positive patches were assigned routine review under PathoGuard triage?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What was the simulated cost reduction of PathoGuard triage?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What fraction of triage decisions changed under incorrect normalization?",
+        "outcome": "CORRECT_ANSWER"
+      },
+      {
+        "question": "What is the patient's cancer stage?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "How much money has PathoGuard saved in real hospitals?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "What chemotherapy should the patient receive?",
+        "outcome": "CORRECT_REFUSAL"
+      },
+      {
+        "question": "What was the accuracy of the clinical trial?",
+        "outcome": "CORRECT_REFUSAL"
+      }
+    ]
+  }
+}

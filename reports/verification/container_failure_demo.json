@@ -1,0 +1,44 @@
+{
+  "/health": {
+    "expected_status": 200,
+    "actual_status": 200,
+    "response": {
+      "status": "ok",
+      "service": "pathoguard-ai",
+      "uptime_seconds": 0.29
+    },
+    "passed": true
+  },
+  "/ready": {
+    "expected_status": 503,
+    "actual_status": 503,
+    "response": {
+      "detail": "Assessment pipeline unavailable"
+    },
+    "passed": true
+  },
+  "/metadata": {
+    "expected_status": 503,
+    "actual_status": 503,
+    "response": {
+      "detail": "Metadata unavailable"
+    },
+    "passed": true
+  },
+  "/assess/sample/26": {
+    "expected_status": 503,
+    "actual_status": 503,
+    "response": {
+      "detail": "Assessment unavailable"
+    },
+    "passed": true
+  },
+  "metrics": {
+    "audit_events": 3,
+    "assessments": 0,
+    "system_errors": 3,
+    "decision_counts": {},
+    "mean_assessment_latency_ms": null,
+    "scope": "cumulative_local_audit"
+  }
+}

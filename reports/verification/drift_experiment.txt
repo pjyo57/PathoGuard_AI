@@ -1,0 +1,42 @@
+clean_1 WARNING []
+clean_2 WARNING []
+clean_3 STABLE []
+clean_4 WARNING []
+clean_5 WARNING []
+blur DRIFT ['sharpness', 'contrast', 'tissue_fraction']
+bright DRIFT ['brightness', 'tissue_fraction', 'red_mean', 'green_mean', 'blue_mean']
+dark DRIFT ['sharpness', 'contrast', 'brightness', 'tissue_fraction', 'red_mean', 'green_mean', 'blue_mean']
+color_shift DRIFT ['sharpness', 'contrast', 'brightness', 'tissue_fraction', 'red_mean', 'green_mean', 'blue_mean']
+noise DRIFT ['sharpness']
+blank DRIFT ['sharpness', 'contrast', 'brightness', 'tissue_fraction', 'red_mean', 'green_mean', 'blue_mean']
+gradual_0 WARNING []
+gradual_10 WARNING []
+gradual_25 DRIFT ['tissue_fraction']
+gradual_50 DRIFT ['sharpness', 'tissue_fraction', 'green_mean']
+gradual_75 DRIFT ['sharpness', 'contrast', 'tissue_fraction', 'red_mean', 'green_mean', 'blue_mean']
+gradual_100 DRIFT ['sharpness', 'contrast', 'brightness', 'tissue_fraction', 'red_mean', 'green_mean', 'blue_mean']
+
+DRIFT EXPERIMENT RESULTS
+
+   scenario  samples  status  drifted_features  warning_features  max_psi  quality_rejection_rate
+    clean_1      200 WARNING                 0                 3   0.1364                   0.050
+    clean_2      200 WARNING                 0                 2   0.2108                   0.030
+    clean_3      200  STABLE                 0                 0   0.0957                   0.030
+    clean_4      200 WARNING                 0                 4   0.1679                   0.055
+    clean_5      200 WARNING                 0                 2   0.1834                   0.040
+       blur      200   DRIFT                 3                 2   5.2630                   1.000
+     bright      200   DRIFT                 5                 2   3.2185                   0.220
+       dark      200   DRIFT                 7                 0   5.2630                   0.860
+color_shift      200   DRIFT                 7                 0   5.2474                   0.080
+      noise      200   DRIFT                 1                 2   0.7092                   0.005
+      blank      200   DRIFT                 7                 0   5.2630                   1.000
+  gradual_0      200 WARNING                 0                 3   0.1364                   0.050
+ gradual_10      200 WARNING                 0                 5   0.1636                   0.050
+ gradual_25      200   DRIFT                 1                 5   0.4777                   0.050
+ gradual_50      200   DRIFT                 3                 4   1.1835                   0.070
+ gradual_75      200   DRIFT                 6                 1   2.5845                   0.070
+gradual_100      200   DRIFT                 7                 0   5.2474                   0.080
+
+Clean drift alerts: 0
+Clean warning alerts: 4
+Drift evaluation completed.

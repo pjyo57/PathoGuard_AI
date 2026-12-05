@@ -1,0 +1,5 @@
+policy,routine,uncertain,high_priority,missed_positive,false_high_priority,positive_capture,high_priority_precision,escalated_fraction,cost_per_patch,cost_reduction_pct
+default_0.5,1154,0,846,203,49,0.7969999999999999,0.942080378250591,0.423,10.2725,0.0
+f1_optimal,1018,0,982,119,101,0.881,0.8971486761710794,0.491,6.2025,39.62034558286689
+cost_optimal,422,0,1578,6,584,0.994,0.6299112801013942,0.789,1.76,82.86687758578731
+pathoguard_triage,283,936,781,3,32,0.997,0.9590268886043534,0.8585,1.166,88.64930640058408

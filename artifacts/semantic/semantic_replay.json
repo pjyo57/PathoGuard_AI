@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "replayed_claims": 4,
+    "recovered_claims": 4,
+    "additional_llm_calls": 0
+  },
+  "results": [
+    {
+      "question": "What determines a positive PatchCamelyon label?",
+      "claim": {
+        "source": "SCI-PCAM-02",
+        "statement": "A positive label indicates tumor tissue within the central 32 by 32 pixel region."
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "method": "EXACT_SENTENCE",
+      "recovered": true
+    },
+    {
+      "question": "What image symmetries did Veeling and colleagues investigate?",
+      "claim": {
+        "source": "SCI-VEELING-01",
+        "statement": "Veeling and colleagues investigated rotation and reflection symmetries in histopathology images."
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "method": "EXACT_SENTENCE",
+      "recovered": true
+    },
+    {
+      "question": "What is confidence calibration?",
+      "claim": {
+        "source": "SCI-CAL-01",
+        "statement": "Confidence calibration concerns how closely predicted confidence corresponds to observed correctness."
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "method": "EXACT_SENTENCE",
+      "recovered": true
+    },
+    {
+      "question": "How many parameters does temperature scaling use?",
+      "claim": {
+        "source": "SCI-CAL-02",
+        "statement": "Temperature scaling is a single-parameter post-processing calibration method."
+      },
+      "before": "UNSUPPORTED",
+      "after": "SUPPORTED",
+      "method": "EXACT_SENTENCE",
+      "recovered": true
+    }
+  ]
+}
